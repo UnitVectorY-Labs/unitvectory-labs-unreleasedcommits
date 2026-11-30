@@ -6,12 +6,44 @@
   "latest_release_time": "2026-10-22T01:05:34Z",
   "unreleased_commits": [
     {
+      "sha": "9ab3a87a8504e0351b047192534be84a386d0c80",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #277 from UnitVectorY-Labs/dependabot/go_modules/cloud.google.com/go/firestore-1.29.2\n\nchore(deps): bump cloud.google.com/go/firestore from 1.29.1 to 1.29.2",
+      "timestamp": "2026-11-30T03:23:43Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/9ab3a87a8504e0351b047192534be84a386d0c80",
+      "is_merge": true
+    },
+    {
+      "sha": "f47a28b87b88dd641d0e41b2a4895d094697ef5d",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump cloud.google.com/go/firestore from 1.29.1 to 1.29.2\n\nBumps [cloud.google.com/go/firestore](https://github.com/googleapis/google-cloud-go) from 1.29.1 to 1.29.2.\n- [Release notes](https://github.com/googleapis/google-cloud-go/releases)\n- [Changelog](https://github.com/googleapis/google-cloud-go/blob/main/CHANGES.md)\n- [Commits](https://github.com/googleapis/google-cloud-go/compare/channel/v1.29.1...firestore/v1.29.2)\n\n---\nupdated-dependencies:\n- dependency-name: cloud.google.com/go/firestore\n  dependency-version: 1.29.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-11-30T03:21:56Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/f47a28b87b88dd641d0e41b2a4895d094697ef5d",
+      "is_merge": false
+    },
+    {
+      "sha": "04088402e895df861aceb30d9bcfe4039b95f8bc",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #293 from UnitVectorY-Labs/dependabot/go_modules/google.golang.org/api-0.317.0\n\nchore(deps): bump google.golang.org/api from 0.312.0 to 0.317.0",
+      "timestamp": "2026-11-30T03:19:39Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/04088402e895df861aceb30d9bcfe4039b95f8bc",
+      "is_merge": true
+    },
+    {
       "sha": "e8d3276a6d36160fa20a6ce61f11fff39f2ef08b",
       "author": "JaredHatfield",
       "message": "Merge pull request #292 from UnitVectorY-Labs/dependabot/github_actions/codeql-e174a0ad77\n\nchore(deps): bump the codeql group with 3 updates",
       "timestamp": "2026-11-28T20:41:58Z",
       "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/e8d3276a6d36160fa20a6ce61f11fff39f2ef08b",
       "is_merge": true
+    },
+    {
+      "sha": "286a91c1d6fa75cb25b66af531fe1992f893fa43",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump google.golang.org/api from 0.312.0 to 0.317.0\n\nBumps [google.golang.org/api](https://github.com/googleapis/google-api-go-client) from 0.312.0 to 0.317.0.\n- [Release notes](https://github.com/googleapis/google-api-go-client/releases)\n- [Changelog](https://github.com/googleapis/google-api-go-client/blob/main/CHANGES.md)\n- [Commits](https://github.com/googleapis/google-api-go-client/compare/v0.312.0...v0.317.0)\n\n---\nupdated-dependencies:\n- dependency-name: google.golang.org/api\n  dependency-version: 0.317.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-11-28T11:03:29Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/286a91c1d6fa75cb25b66af531fe1992f893fa43",
+      "is_merge": false
     },
     {
       "sha": "9a083cc12d9d2e38b8dd5192f58efd0c8e4ed2d0",
