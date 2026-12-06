@@ -6,6 +6,22 @@
   "latest_release_time": "2026-11-18T11:55:29Z",
   "unreleased_commits": [
     {
+      "sha": "4d74bec988c4e9f69d48459d0fb16ebe802a300e",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #118 from UnitVectorY-Labs/dependabot/github_actions/astral-sh/setup-uv-10.4.2\n\nbuild(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2",
+      "timestamp": "2026-12-05T12:34:48Z",
+      "url": "https://github.com/UnitVectorY-Labs/cfgraft/commit/4d74bec988c4e9f69d48459d0fb16ebe802a300e",
+      "is_merge": true
+    },
+    {
+      "sha": "6969cde791e7f5f8a7d028344d47c82c30245f04",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2\n\nBumps [astral-sh/setup-uv](https://github.com/astral-sh/setup-uv) from 10.4.0 to 10.4.2.\n- [Release notes](https://github.com/astral-sh/setup-uv/releases)\n- [Commits](https://github.com/astral-sh/setup-uv/compare/1db35dd8eee11c5894872e0b383ae6c406cf738d...36300bab3f61b84e19f32b6bd26b7897f3c7e951)\n\n---\nupdated-dependencies:\n- dependency-name: astral-sh/setup-uv\n  dependency-version: 10.4.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-05T11:02:49Z",
+      "url": "https://github.com/UnitVectorY-Labs/cfgraft/commit/6969cde791e7f5f8a7d028344d47c82c30245f04",
+      "is_merge": false
+    },
+    {
       "sha": "de03fb33dc5b5d55a361038795ca7964d59f6deb",
       "author": "JaredHatfield",
       "message": "Merge pull request #117 from UnitVectorY-Labs/dependabot/github_actions/codeql-e174a0ad77\n\nbuild(deps): bump the codeql group with 3 updates",

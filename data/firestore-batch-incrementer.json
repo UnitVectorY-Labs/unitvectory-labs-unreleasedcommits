@@ -6,6 +6,22 @@
   "latest_release_time": "2026-10-22T01:05:34Z",
   "unreleased_commits": [
     {
+      "sha": "3bc8233c7018b851ce578bd7032727235f99c2b3",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #294 from UnitVectorY-Labs/dependabot/github_actions/astral-sh/setup-uv-10.4.2\n\nchore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2",
+      "timestamp": "2026-12-05T12:34:43Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/3bc8233c7018b851ce578bd7032727235f99c2b3",
+      "is_merge": true
+    },
+    {
+      "sha": "9b641c8f64545eb0d53c5a65a497f9348e87d10d",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2\n\nBumps [astral-sh/setup-uv](https://github.com/astral-sh/setup-uv) from 10.4.0 to 10.4.2.\n- [Release notes](https://github.com/astral-sh/setup-uv/releases)\n- [Commits](https://github.com/astral-sh/setup-uv/compare/1db35dd8eee11c5894872e0b383ae6c406cf738d...36300bab3f61b84e19f32b6bd26b7897f3c7e951)\n\n---\nupdated-dependencies:\n- dependency-name: astral-sh/setup-uv\n  dependency-version: 10.4.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-05T11:12:49Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/9b641c8f64545eb0d53c5a65a497f9348e87d10d",
+      "is_merge": false
+    },
+    {
       "sha": "9ab3a87a8504e0351b047192534be84a386d0c80",
       "author": "JaredHatfield",
       "message": "Merge pull request #277 from UnitVectorY-Labs/dependabot/go_modules/cloud.google.com/go/firestore-1.29.2\n\nchore(deps): bump cloud.google.com/go/firestore from 1.29.1 to 1.29.2",

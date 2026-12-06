@@ -6,6 +6,22 @@
   "latest_release_time": "2026-10-22T00:30:02Z",
   "unreleased_commits": [
     {
+      "sha": "548444a20825ec7a20e4e66f5340498e557febb9",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #123 from UnitVectorY-Labs/dependabot/github_actions/astral-sh/setup-uv-10.4.2\n\nbuild(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2",
+      "timestamp": "2026-12-05T12:34:47Z",
+      "url": "https://github.com/UnitVectorY-Labs/gowebshot/commit/548444a20825ec7a20e4e66f5340498e557febb9",
+      "is_merge": true
+    },
+    {
+      "sha": "120d7b498a10c66f01a8557ffda44768493b2206",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2\n\nBumps [astral-sh/setup-uv](https://github.com/astral-sh/setup-uv) from 10.4.0 to 10.4.2.\n- [Release notes](https://github.com/astral-sh/setup-uv/releases)\n- [Commits](https://github.com/astral-sh/setup-uv/compare/1db35dd8eee11c5894872e0b383ae6c406cf738d...36300bab3f61b84e19f32b6bd26b7897f3c7e951)\n\n---\nupdated-dependencies:\n- dependency-name: astral-sh/setup-uv\n  dependency-version: 10.4.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-05T11:06:15Z",
+      "url": "https://github.com/UnitVectorY-Labs/gowebshot/commit/120d7b498a10c66f01a8557ffda44768493b2206",
+      "is_merge": false
+    },
+    {
       "sha": "a67b2dbd27a42ea4c7408d023ff48c33fed4d4b8",
       "author": "JaredHatfield",
       "message": "Merge pull request #122 from UnitVectorY-Labs/dependabot/github_actions/codeql-e174a0ad77\n\nbuild(deps): bump the codeql group with 3 updates",

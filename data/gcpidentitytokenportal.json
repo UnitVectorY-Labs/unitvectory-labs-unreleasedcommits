@@ -6,6 +6,22 @@
   "latest_release_time": "2026-10-22T01:12:05Z",
   "unreleased_commits": [
     {
+      "sha": "9da07ca04bb7358909540a4bfbc435e055c7630c",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #320 from UnitVectorY-Labs/dependabot/github_actions/astral-sh/setup-uv-10.4.2\n\nchore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2",
+      "timestamp": "2026-12-05T12:34:39Z",
+      "url": "https://github.com/UnitVectorY-Labs/gcpidentitytokenportal/commit/9da07ca04bb7358909540a4bfbc435e055c7630c",
+      "is_merge": true
+    },
+    {
+      "sha": "16ab93d2ce9724c43a5352249ae988999c9b2a93",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2\n\nBumps [astral-sh/setup-uv](https://github.com/astral-sh/setup-uv) from 10.4.0 to 10.4.2.\n- [Release notes](https://github.com/astral-sh/setup-uv/releases)\n- [Commits](https://github.com/astral-sh/setup-uv/compare/1db35dd8eee11c5894872e0b383ae6c406cf738d...36300bab3f61b84e19f32b6bd26b7897f3c7e951)\n\n---\nupdated-dependencies:\n- dependency-name: astral-sh/setup-uv\n  dependency-version: 10.4.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-05T11:01:51Z",
+      "url": "https://github.com/UnitVectorY-Labs/gcpidentitytokenportal/commit/16ab93d2ce9724c43a5352249ae988999c9b2a93",
+      "is_merge": false
+    },
+    {
       "sha": "8530084e846b70393ac96624a3147299b186e707",
       "author": "JaredHatfield",
       "message": "Merge pull request #318 from UnitVectorY-Labs/dependabot/go_modules/google.golang.org/api-0.317.0\n\nchore(deps): bump google.golang.org/api from 0.312.0 to 0.317.0",
