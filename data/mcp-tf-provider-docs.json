@@ -6,6 +6,22 @@
   "latest_release_time": "2026-10-22T00:46:34Z",
   "unreleased_commits": [
     {
+      "sha": "2b8094f0e51df1f2fe01377390be13df52e17510",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #190 from UnitVectorY-Labs/repver/go-v1.27.5\n\nUpdate Go version to v1.27.5",
+      "timestamp": "2026-12-10T08:02:51Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-tf-provider-docs/commit/2b8094f0e51df1f2fe01377390be13df52e17510",
+      "is_merge": true
+    },
+    {
+      "sha": "1227dc80a9af298f7a02f6787407a6df418509bf",
+      "author": "JaredHatfield",
+      "message": "Update Go version to v1.27.5",
+      "timestamp": "2026-12-10T07:57:42Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-tf-provider-docs/commit/1227dc80a9af298f7a02f6787407a6df418509bf",
+      "is_merge": false
+    },
+    {
       "sha": "efbb1ce67590aad7309f9db37f9aed79280625cb",
       "author": "JaredHatfield",
       "message": "Merge pull request #188 from UnitVectorY-Labs/dependabot/github_actions/astral-sh/setup-uv-10.4.2\n\nchore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2",

@@ -4,6 +4,23 @@
   "default_branch": "main",
   "latest_release_tag": "v0.3.0",
   "latest_release_time": "2026-12-07T13:00:43Z",
-  "unreleased_commits": [],
+  "unreleased_commits": [
+    {
+      "sha": "d4b2b0ca093cae08a89b96655cac135bc60aea0d",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #127 from UnitVectorY-Labs/repver/go-v1.27.5\n\nUpdate Go version to v1.27.5",
+      "timestamp": "2026-12-10T08:02:55Z",
+      "url": "https://github.com/UnitVectorY-Labs/gowebshot/commit/d4b2b0ca093cae08a89b96655cac135bc60aea0d",
+      "is_merge": true
+    },
+    {
+      "sha": "0a381a435285c417bfe6c44872e04a9e1fdbcfe0",
+      "author": "JaredHatfield",
+      "message": "Update Go version to v1.27.5",
+      "timestamp": "2026-12-10T07:56:22Z",
+      "url": "https://github.com/UnitVectorY-Labs/gowebshot/commit/0a381a435285c417bfe6c44872e04a9e1fdbcfe0",
+      "is_merge": false
+    }
+  ],
   "repository_url": "https://github.com/UnitVectorY-Labs/gowebshot"
 }

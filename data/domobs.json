@@ -1,0 +1,26 @@
+{
+  "owner": "UnitVectorY-Labs",
+  "name": "domobs",
+  "default_branch": "main",
+  "latest_release_tag": "v0.1.1",
+  "latest_release_time": "2026-12-09T13:56:10Z",
+  "unreleased_commits": [
+    {
+      "sha": "0dda808dabf960dee7ddf310177e90eb26313f64",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #3 from UnitVectorY-Labs/repver/go-v1.27.5\n\nUpdate Go version to v1.27.5",
+      "timestamp": "2026-12-10T08:02:57Z",
+      "url": "https://github.com/UnitVectorY-Labs/domobs/commit/0dda808dabf960dee7ddf310177e90eb26313f64",
+      "is_merge": true
+    },
+    {
+      "sha": "9022246749c5de65a35b39ae2abb74057f412517",
+      "author": "JaredHatfield",
+      "message": "Update Go version to v1.27.5",
+      "timestamp": "2026-12-10T07:54:45Z",
+      "url": "https://github.com/UnitVectorY-Labs/domobs/commit/9022246749c5de65a35b39ae2abb74057f412517",
+      "is_merge": false
+    }
+  ],
+  "repository_url": "https://github.com/UnitVectorY-Labs/domobs"
+}
