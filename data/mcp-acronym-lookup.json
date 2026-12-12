@@ -6,6 +6,22 @@
   "latest_release_time": "2026-10-22T00:33:17Z",
   "unreleased_commits": [
     {
+      "sha": "e090b47ccbad96522201f40afb460229aea541bd",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #199 from UnitVectorY-Labs/dependabot/go_modules/github.com/modelcontextprotocol/go-sdk-1.9.1\n\nchore(deps): bump github.com/modelcontextprotocol/go-sdk from 1.8.0 to 1.9.1",
+      "timestamp": "2026-12-12T11:50:32Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-acronym-lookup/commit/e090b47ccbad96522201f40afb460229aea541bd",
+      "is_merge": true
+    },
+    {
+      "sha": "ec604c3f897efb0c4587e6f7fb1cff6e8645d2c6",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump github.com/modelcontextprotocol/go-sdk\n\nBumps [github.com/modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) from 1.8.0 to 1.9.1.\n- [Release notes](https://github.com/modelcontextprotocol/go-sdk/releases)\n- [Commits](https://github.com/modelcontextprotocol/go-sdk/compare/v1.8.0...v1.9.1)\n\n---\nupdated-dependencies:\n- dependency-name: github.com/modelcontextprotocol/go-sdk\n  dependency-version: 1.9.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-12T11:04:12Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-acronym-lookup/commit/ec604c3f897efb0c4587e6f7fb1cff6e8645d2c6",
+      "is_merge": false
+    },
+    {
       "sha": "2c8ce9d81ed048c6a5f338a0006354020ad2264f",
       "author": "JaredHatfield",
       "message": "Merge pull request #198 from UnitVectorY-Labs/repver/go-v1.27.5\n\nUpdate Go version to v1.27.5",

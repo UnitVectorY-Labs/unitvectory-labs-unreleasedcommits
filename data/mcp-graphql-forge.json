@@ -4,6 +4,39 @@
   "default_branch": "main",
   "latest_release_tag": "v0.11.5",
   "latest_release_time": "2026-12-10T23:17:17Z",
-  "unreleased_commits": [],
+  "unreleased_commits": [
+    {
+      "sha": "b1aaacfd3c71eefe88aa459fb856649614a749fd",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #214 from UnitVectorY-Labs/dependabot/go_modules/github.com/modelcontextprotocol/go-sdk-1.9.1\n\nchore(deps): bump github.com/modelcontextprotocol/go-sdk from 1.8.0 to 1.9.1",
+      "timestamp": "2026-12-12T11:50:33Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-graphql-forge/commit/b1aaacfd3c71eefe88aa459fb856649614a749fd",
+      "is_merge": true
+    },
+    {
+      "sha": "b9aba081098d1cc1c3e1cfdad7ba02607aecb8db",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #213 from UnitVectorY-Labs/dependabot/github_actions/codeql-dbaa36458d\n\nchore(deps): bump the codeql group with 3 updates",
+      "timestamp": "2026-12-12T11:26:16Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-graphql-forge/commit/b9aba081098d1cc1c3e1cfdad7ba02607aecb8db",
+      "is_merge": true
+    },
+    {
+      "sha": "1910b894dd165593a3c12ae07ec6656e191faabb",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump github.com/modelcontextprotocol/go-sdk\n\nBumps [github.com/modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) from 1.8.0 to 1.9.1.\n- [Release notes](https://github.com/modelcontextprotocol/go-sdk/releases)\n- [Commits](https://github.com/modelcontextprotocol/go-sdk/compare/v1.8.0...v1.9.1)\n\n---\nupdated-dependencies:\n- dependency-name: github.com/modelcontextprotocol/go-sdk\n  dependency-version: 1.9.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-12T11:06:07Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-graphql-forge/commit/1910b894dd165593a3c12ae07ec6656e191faabb",
+      "is_merge": false
+    },
+    {
+      "sha": "98be86108b224290f20740e2e2eb683f94e71a61",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-12T11:05:32Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-graphql-forge/commit/98be86108b224290f20740e2e2eb683f94e71a61",
+      "is_merge": false
+    }
+  ],
   "repository_url": "https://github.com/UnitVectorY-Labs/mcp-graphql-forge"
 }

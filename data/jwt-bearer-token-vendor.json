@@ -6,6 +6,22 @@
   "latest_release_time": "2025-12-06T18:46:02Z",
   "unreleased_commits": [
     {
+      "sha": "6108919a3e614f8595d7e4db301d0648c0350e20",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #116 from UnitVectorY-Labs/dependabot/github_actions/actions/setup-node-7.2.0\n\nchore(deps): bump actions/setup-node from 7.1.0 to 7.2.0",
+      "timestamp": "2026-12-12T11:50:32Z",
+      "url": "https://github.com/UnitVectorY-Labs/jwt-bearer-token-vendor/commit/6108919a3e614f8595d7e4db301d0648c0350e20",
+      "is_merge": true
+    },
+    {
+      "sha": "12fbabedee4320f137b798633745aa1aa4072d96",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump actions/setup-node from 7.1.0 to 7.2.0\n\nBumps [actions/setup-node](https://github.com/actions/setup-node) from 7.1.0 to 7.2.0.\n- [Release notes](https://github.com/actions/setup-node/releases)\n- [Commits](https://github.com/actions/setup-node/compare/949feb2413d6458794dcd2491c4babbbce0c15c1...8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce)\n\n---\nupdated-dependencies:\n- dependency-name: actions/setup-node\n  dependency-version: 7.2.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-05T12:37:17Z",
+      "url": "https://github.com/UnitVectorY-Labs/jwt-bearer-token-vendor/commit/12fbabedee4320f137b798633745aa1aa4072d96",
+      "is_merge": false
+    },
+    {
       "sha": "9855b9a62c8f885f5fc5a46a60417a561dc95f1e",
       "author": "JaredHatfield",
       "message": "Merge pull request #117 from UnitVectorY-Labs/dependabot/github_actions/astral-sh/setup-uv-10.4.2\n\nchore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2",

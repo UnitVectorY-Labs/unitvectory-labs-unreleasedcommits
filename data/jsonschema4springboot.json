@@ -6,6 +6,14 @@
   "latest_release_time": "2026-06-22T22:26:01Z",
   "unreleased_commits": [
     {
+      "sha": "5c22ca8a8c3d13eb49606eb73251594121b22238",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #302 from UnitVectorY-Labs/dependabot/maven/org.mockito-mockito-core-5.25.0\n\nchore(deps-dev): bump org.mockito:mockito-core from 5.24.0 to 5.25.0",
+      "timestamp": "2026-12-12T11:50:32Z",
+      "url": "https://github.com/UnitVectorY-Labs/jsonschema4springboot/commit/5c22ca8a8c3d13eb49606eb73251594121b22238",
+      "is_merge": true
+    },
+    {
       "sha": "690482cb79d4af078c2772ee82c338aabcfbcbdc",
       "author": "JaredHatfield",
       "message": "Merge pull request #304 from UnitVectorY-Labs/dependabot/github_actions/astral-sh/setup-uv-10.4.2\n\nchore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2",
@@ -19,6 +27,14 @@
       "message": "chore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2\n\nBumps [astral-sh/setup-uv](https://github.com/astral-sh/setup-uv) from 10.4.0 to 10.4.2.\n- [Release notes](https://github.com/astral-sh/setup-uv/releases)\n- [Commits](https://github.com/astral-sh/setup-uv/compare/1db35dd8eee11c5894872e0b383ae6c406cf738d...36300bab3f61b84e19f32b6bd26b7897f3c7e951)\n\n---\nupdated-dependencies:\n- dependency-name: astral-sh/setup-uv\n  dependency-version: 10.4.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
       "timestamp": "2026-12-05T11:01:52Z",
       "url": "https://github.com/UnitVectorY-Labs/jsonschema4springboot/commit/4321e635bd79905e1110155659800e0f25a13b4a",
+      "is_merge": false
+    },
+    {
+      "sha": "8ef663116977a21c46f0d8e68a14808b59e8529f",
+      "author": "dependabot[bot]",
+      "message": "chore(deps-dev): bump org.mockito:mockito-core from 5.24.0 to 5.25.0\n\nBumps [org.mockito:mockito-core](https://github.com/mockito/mockito) from 5.24.0 to 5.25.0.\n- [Release notes](https://github.com/mockito/mockito/releases)\n- [Commits](https://github.com/mockito/mockito/compare/v5.24.0...v5.25.0)\n\n---\nupdated-dependencies:\n- dependency-name: org.mockito:mockito-core\n  dependency-version: 5.25.0\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-05T11:01:43Z",
+      "url": "https://github.com/UnitVectorY-Labs/jsonschema4springboot/commit/8ef663116977a21c46f0d8e68a14808b59e8529f",
       "is_merge": false
     },
     {

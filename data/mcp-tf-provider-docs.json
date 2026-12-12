@@ -4,6 +4,23 @@
   "default_branch": "main",
   "latest_release_tag": "v0.4.5",
   "latest_release_time": "2026-12-10T23:17:19Z",
-  "unreleased_commits": [],
+  "unreleased_commits": [
+    {
+      "sha": "fdcfab5e9be35af8580319c4a6530971f3b6397c",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #192 from UnitVectorY-Labs/dependabot/go_modules/github.com/modelcontextprotocol/go-sdk-1.9.1\n\nchore(deps): bump github.com/modelcontextprotocol/go-sdk from 1.8.0 to 1.9.1",
+      "timestamp": "2026-12-12T11:50:32Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-tf-provider-docs/commit/fdcfab5e9be35af8580319c4a6530971f3b6397c",
+      "is_merge": true
+    },
+    {
+      "sha": "b69147baa546e39eb286c03bd27d7e57edcc5024",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump github.com/modelcontextprotocol/go-sdk\n\nBumps [github.com/modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) from 1.8.0 to 1.9.1.\n- [Release notes](https://github.com/modelcontextprotocol/go-sdk/releases)\n- [Commits](https://github.com/modelcontextprotocol/go-sdk/compare/v1.8.0...v1.9.1)\n\n---\nupdated-dependencies:\n- dependency-name: github.com/modelcontextprotocol/go-sdk\n  dependency-version: 1.9.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-12T11:03:22Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-tf-provider-docs/commit/b69147baa546e39eb286c03bd27d7e57edcc5024",
+      "is_merge": false
+    }
+  ],
   "repository_url": "https://github.com/UnitVectorY-Labs/mcp-tf-provider-docs"
 }

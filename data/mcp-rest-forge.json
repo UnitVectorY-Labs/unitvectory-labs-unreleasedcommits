@@ -4,6 +4,39 @@
   "default_branch": "main",
   "latest_release_tag": "v0.2.5",
   "latest_release_time": "2026-12-10T23:17:19Z",
-  "unreleased_commits": [],
+  "unreleased_commits": [
+    {
+      "sha": "de3b9bc63c269199d7afbba0452c3e42499edcda",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #150 from UnitVectorY-Labs/dependabot/go_modules/github.com/modelcontextprotocol/go-sdk-1.9.1\n\nbuild(deps): bump github.com/modelcontextprotocol/go-sdk from 1.8.0 to 1.9.1",
+      "timestamp": "2026-12-12T11:50:33Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-rest-forge/commit/de3b9bc63c269199d7afbba0452c3e42499edcda",
+      "is_merge": true
+    },
+    {
+      "sha": "dba1a9249dcf442c33cd289a2bafbc18b24dccc3",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #152 from UnitVectorY-Labs/dependabot/github_actions/codeql-dbaa36458d\n\nbuild(deps): bump the codeql group with 3 updates",
+      "timestamp": "2026-12-12T11:26:16Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-rest-forge/commit/dba1a9249dcf442c33cd289a2bafbc18b24dccc3",
+      "is_merge": true
+    },
+    {
+      "sha": "10ba631765a5cdcab50afbc684382a82c32bc60f",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-12T11:07:40Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-rest-forge/commit/10ba631765a5cdcab50afbc684382a82c32bc60f",
+      "is_merge": false
+    },
+    {
+      "sha": "4758aab73ed3c44ba77b7f51e84b87b8c63351b3",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump github.com/modelcontextprotocol/go-sdk\n\nBumps [github.com/modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) from 1.8.0 to 1.9.1.\n- [Release notes](https://github.com/modelcontextprotocol/go-sdk/releases)\n- [Commits](https://github.com/modelcontextprotocol/go-sdk/compare/v1.8.0...v1.9.1)\n\n---\nupdated-dependencies:\n- dependency-name: github.com/modelcontextprotocol/go-sdk\n  dependency-version: 1.9.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-12T11:04:20Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-rest-forge/commit/4758aab73ed3c44ba77b7f51e84b87b8c63351b3",
+      "is_merge": false
+    }
+  ],
   "repository_url": "https://github.com/UnitVectorY-Labs/mcp-rest-forge"
 }
