@@ -6,6 +6,22 @@
   "latest_release_time": "2026-12-10T23:17:19Z",
   "unreleased_commits": [
     {
+      "sha": "648ca964d59b6b6ca6b7ec1e84ba59f6d56732c4",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #151 from UnitVectorY-Labs/dependabot/go_modules/github.com/google/jsonschema-go-0.4.4\n\nbuild(deps): bump github.com/google/jsonschema-go from 0.4.3 to 0.4.4",
+      "timestamp": "2026-12-18T01:18:03Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-rest-forge/commit/648ca964d59b6b6ca6b7ec1e84ba59f6d56732c4",
+      "is_merge": true
+    },
+    {
+      "sha": "64d5b56168d96c71ec3a62974d7a01e6ab266448",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump github.com/google/jsonschema-go from 0.4.3 to 0.4.4\n\nBumps [github.com/google/jsonschema-go](https://github.com/google/jsonschema-go) from 0.4.3 to 0.4.4.\n- [Release notes](https://github.com/google/jsonschema-go/releases)\n- [Commits](https://github.com/google/jsonschema-go/compare/0.4.3...v0.4.4)\n\n---\nupdated-dependencies:\n- dependency-name: github.com/google/jsonschema-go\n  dependency-version: 0.4.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-12T11:52:36Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-rest-forge/commit/64d5b56168d96c71ec3a62974d7a01e6ab266448",
+      "is_merge": false
+    },
+    {
       "sha": "de3b9bc63c269199d7afbba0452c3e42499edcda",
       "author": "JaredHatfield",
       "message": "Merge pull request #150 from UnitVectorY-Labs/dependabot/go_modules/github.com/modelcontextprotocol/go-sdk-1.9.1\n\nbuild(deps): bump github.com/modelcontextprotocol/go-sdk from 1.8.0 to 1.9.1",

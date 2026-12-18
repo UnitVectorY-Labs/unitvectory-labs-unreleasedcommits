@@ -6,6 +6,30 @@
   "latest_release_time": "2026-06-22T22:44:58Z",
   "unreleased_commits": [
     {
+      "sha": "e5d6967cd5bfe3a229ceb6391041a58812cab49b",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #247 from UnitVectorY-Labs/dependabot/maven/com.google.auth-google-auth-library-oauth2-http-1.59.0\n\nchore(deps): bump com.google.auth:google-auth-library-oauth2-http from 1.58.0 to 1.59.0",
+      "timestamp": "2026-12-18T01:20:52Z",
+      "url": "https://github.com/UnitVectorY-Labs/simplegoogleidtoken/commit/e5d6967cd5bfe3a229ceb6391041a58812cab49b",
+      "is_merge": true
+    },
+    {
+      "sha": "b702b3113ef18942a956c3ae8f5515dda0f6a8b9",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #245 from UnitVectorY-Labs/dependabot/maven/org.junit.jupiter-junit-jupiter-engine-5.14.5\n\nchore(deps-dev): bump org.junit.jupiter:junit-jupiter-engine from 5.14.4 to 5.14.5",
+      "timestamp": "2026-12-18T01:20:24Z",
+      "url": "https://github.com/UnitVectorY-Labs/simplegoogleidtoken/commit/b702b3113ef18942a956c3ae8f5515dda0f6a8b9",
+      "is_merge": true
+    },
+    {
+      "sha": "24cd38d4664aa1add0aeb860341b68f6ba99a660",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump com.google.auth:google-auth-library-oauth2-http\n\nBumps com.google.auth:google-auth-library-oauth2-http from 1.58.0 to 1.59.0.\n\n---\nupdated-dependencies:\n- dependency-name: com.google.auth:google-auth-library-oauth2-http\n  dependency-version: 1.59.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-12T11:01:43Z",
+      "url": "https://github.com/UnitVectorY-Labs/simplegoogleidtoken/commit/24cd38d4664aa1add0aeb860341b68f6ba99a660",
+      "is_merge": false
+    },
+    {
       "sha": "181c79f127ff6f1ac13c59bbe81546037d3faa60",
       "author": "JaredHatfield",
       "message": "Merge pull request #246 from UnitVectorY-Labs/dependabot/github_actions/astral-sh/setup-uv-10.4.2\n\nchore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2",
@@ -19,6 +43,14 @@
       "message": "chore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2\n\nBumps [astral-sh/setup-uv](https://github.com/astral-sh/setup-uv) from 10.4.0 to 10.4.2.\n- [Release notes](https://github.com/astral-sh/setup-uv/releases)\n- [Commits](https://github.com/astral-sh/setup-uv/compare/1db35dd8eee11c5894872e0b383ae6c406cf738d...36300bab3f61b84e19f32b6bd26b7897f3c7e951)\n\n---\nupdated-dependencies:\n- dependency-name: astral-sh/setup-uv\n  dependency-version: 10.4.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
       "timestamp": "2026-12-05T11:01:57Z",
       "url": "https://github.com/UnitVectorY-Labs/simplegoogleidtoken/commit/8c1f5f50703f500549e38185d27ccb4aa54b1e26",
+      "is_merge": false
+    },
+    {
+      "sha": "d9187397b734a81a9bcba7b38529ab84209e0cd6",
+      "author": "dependabot[bot]",
+      "message": "chore(deps-dev): bump org.junit.jupiter:junit-jupiter-engine\n\nBumps [org.junit.jupiter:junit-jupiter-engine](https://github.com/junit-team/junit-framework) from 5.14.4 to 5.14.5.\n- [Release notes](https://github.com/junit-team/junit-framework/releases)\n- [Commits](https://github.com/junit-team/junit-framework/compare/r5.14.4...r5.14.5)\n\n---\nupdated-dependencies:\n- dependency-name: org.junit.jupiter:junit-jupiter-engine\n  dependency-version: 5.14.5\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-05T11:01:45Z",
+      "url": "https://github.com/UnitVectorY-Labs/simplegoogleidtoken/commit/d9187397b734a81a9bcba7b38529ab84209e0cd6",
       "is_merge": false
     },
     {

@@ -6,6 +6,22 @@
   "latest_release_time": "2026-08-13T00:56:37Z",
   "unreleased_commits": [
     {
+      "sha": "89bdb81fc63af1a9c0853403492c6d6b9a074e94",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #201 from UnitVectorY-Labs/dependabot/maven/org.junit.jupiter-junit-jupiter-engine-5.14.5\n\nchore(deps-dev): bump org.junit.jupiter:junit-jupiter-engine from 5.14.4 to 5.14.5",
+      "timestamp": "2026-12-18T01:20:23Z",
+      "url": "https://github.com/UnitVectorY-Labs/kubetogoogleidtoken/commit/89bdb81fc63af1a9c0853403492c6d6b9a074e94",
+      "is_merge": true
+    },
+    {
+      "sha": "5ff725c5f7b604132ffe3177ed5ac212a98195a0",
+      "author": "dependabot[bot]",
+      "message": "chore(deps-dev): bump org.junit.jupiter:junit-jupiter-engine\n\nBumps [org.junit.jupiter:junit-jupiter-engine](https://github.com/junit-team/junit-framework) from 5.14.4 to 5.14.5.\n- [Release notes](https://github.com/junit-team/junit-framework/releases)\n- [Commits](https://github.com/junit-team/junit-framework/compare/r5.14.4...r5.14.5)\n\n---\nupdated-dependencies:\n- dependency-name: org.junit.jupiter:junit-jupiter-engine\n  dependency-version: 5.14.5\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-12T11:52:53Z",
+      "url": "https://github.com/UnitVectorY-Labs/kubetogoogleidtoken/commit/5ff725c5f7b604132ffe3177ed5ac212a98195a0",
+      "is_merge": false
+    },
+    {
       "sha": "9de4d0fa8124e88942b3f527c2b2ae47a3e0f871",
       "author": "JaredHatfield",
       "message": "Merge pull request #202 from UnitVectorY-Labs/dependabot/maven/org.mockito-mockito-core-5.25.0\n\nchore(deps-dev): bump org.mockito:mockito-core from 5.24.0 to 5.25.0",
