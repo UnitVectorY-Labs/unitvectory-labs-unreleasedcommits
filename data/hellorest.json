@@ -4,6 +4,47 @@
   "default_branch": "main",
   "latest_release_tag": "v1.3.5",
   "latest_release_time": "2026-12-10T23:17:15Z",
-  "unreleased_commits": [],
+  "unreleased_commits": [
+    {
+      "sha": "ddbfbc54fe9e213a2c7c3fd376db552b1871fea0",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #195 from UnitVectorY-Labs/migrate-json-v2-194\n\nMigrate JSON response to v2",
+      "timestamp": "2026-12-19T15:04:06Z",
+      "url": "https://github.com/UnitVectorY-Labs/hellorest/commit/ddbfbc54fe9e213a2c7c3fd376db552b1871fea0",
+      "is_merge": true
+    },
+    {
+      "sha": "9a7fe8b7242702d5e5d270711061c524a609e177",
+      "author": "JaredHatfield",
+      "message": "Merge remote-tracking branch 'origin/main' into migrate-json-v2-194",
+      "timestamp": "2026-12-19T15:02:46Z",
+      "url": "https://github.com/UnitVectorY-Labs/hellorest/commit/9a7fe8b7242702d5e5d270711061c524a609e177",
+      "is_merge": true
+    },
+    {
+      "sha": "1531e0259fa61b062f6d115142c75f5ae9125528",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #210 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nbuild(deps): bump the codeql group with 3 updates",
+      "timestamp": "2026-12-19T11:59:14Z",
+      "url": "https://github.com/UnitVectorY-Labs/hellorest/commit/1531e0259fa61b062f6d115142c75f5ae9125528",
+      "is_merge": true
+    },
+    {
+      "sha": "0446743fc7fa8df53a12d9c679a036e43c4ac899",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:01:50Z",
+      "url": "https://github.com/UnitVectorY-Labs/hellorest/commit/0446743fc7fa8df53a12d9c679a036e43c4ac899",
+      "is_merge": false
+    },
+    {
+      "sha": "5ab0257a77641b3b22bf81c94fb91372d190c7d2",
+      "author": "JaredHatfield",
+      "message": "Migrate JSON response to v2",
+      "timestamp": "2026-11-11T01:52:29Z",
+      "url": "https://github.com/UnitVectorY-Labs/hellorest/commit/5ab0257a77641b3b22bf81c94fb91372d190c7d2",
+      "is_merge": false
+    }
+  ],
   "repository_url": "https://github.com/UnitVectorY-Labs/hellorest"
 }

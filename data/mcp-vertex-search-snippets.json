@@ -6,6 +6,38 @@
   "latest_release_time": "2026-12-10T23:17:19Z",
   "unreleased_commits": [
     {
+      "sha": "b0b8548921bde593b2bb41387ddcb1309aa92cda",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #175 from UnitVectorY-Labs/fix/json-v2-174\n\nMigrate Vertex JSON handling to v2",
+      "timestamp": "2026-12-19T14:56:28Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-vertex-search-snippets/commit/b0b8548921bde593b2bb41387ddcb1309aa92cda",
+      "is_merge": true
+    },
+    {
+      "sha": "1df1bda5dd8f21094984f48f78917ff6c0fa33b6",
+      "author": "JaredHatfield",
+      "message": "Merge remote-tracking branch 'origin/main' into fix/json-v2-174",
+      "timestamp": "2026-12-19T14:55:07Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-vertex-search-snippets/commit/1df1bda5dd8f21094984f48f78917ff6c0fa33b6",
+      "is_merge": true
+    },
+    {
+      "sha": "83fe64f1953a614767e090f9459b09f960a78b0c",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #192 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nchore(deps): bump the codeql group with 3 updates",
+      "timestamp": "2026-12-19T11:59:18Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-vertex-search-snippets/commit/83fe64f1953a614767e090f9459b09f960a78b0c",
+      "is_merge": true
+    },
+    {
+      "sha": "7d144a65ad167d352c28cb4ef1770ca6b480ac5a",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:05:57Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-vertex-search-snippets/commit/7d144a65ad167d352c28cb4ef1770ca6b480ac5a",
+      "is_merge": false
+    },
+    {
       "sha": "40ba3c186581757cb150ccfa1dee42f553a3c6c1",
       "author": "JaredHatfield",
       "message": "Merge pull request #191 from UnitVectorY-Labs/dependabot/go_modules/github.com/modelcontextprotocol/go-sdk-1.9.1\n\nchore(deps): bump github.com/modelcontextprotocol/go-sdk from 1.8.0 to 1.9.1",
@@ -19,6 +51,14 @@
       "message": "chore(deps): bump github.com/modelcontextprotocol/go-sdk\n\nBumps [github.com/modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) from 1.8.0 to 1.9.1.\n- [Release notes](https://github.com/modelcontextprotocol/go-sdk/releases)\n- [Commits](https://github.com/modelcontextprotocol/go-sdk/compare/v1.8.0...v1.9.1)\n\n---\nupdated-dependencies:\n- dependency-name: github.com/modelcontextprotocol/go-sdk\n  dependency-version: 1.9.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
       "timestamp": "2026-12-12T11:02:50Z",
       "url": "https://github.com/UnitVectorY-Labs/mcp-vertex-search-snippets/commit/6f9c5dd7ee392718e95156ca6a96d132553d53b0",
+      "is_merge": false
+    },
+    {
+      "sha": "87dcaf2f86c642e8aacfad76d36b3930c0732c4a",
+      "author": "JaredHatfield",
+      "message": "Migrate Vertex JSON handling to v2",
+      "timestamp": "2026-11-11T02:01:11Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-vertex-search-snippets/commit/87dcaf2f86c642e8aacfad76d36b3930c0732c4a",
       "is_merge": false
     }
   ],

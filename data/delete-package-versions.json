@@ -6,6 +6,38 @@
   "latest_release_time": "2026-11-18T01:08:05Z",
   "unreleased_commits": [
     {
+      "sha": "2582ef929859efd7337296a050cca9284a3508fd",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #12 from UnitVectorY-Labs/dependabot/npm_and_yarn/minimatch-11.0.10\n\nbuild: bump minimatch from 11.0.9 to 11.0.10",
+      "timestamp": "2026-12-19T14:48:52Z",
+      "url": "https://github.com/UnitVectorY-Labs/delete-package-versions/commit/2582ef929859efd7337296a050cca9284a3508fd",
+      "is_merge": true
+    },
+    {
+      "sha": "6023e0f156502a8e945912663cf527b1161bae27",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #13 from UnitVectorY-Labs/dependabot/npm_and_yarn/cross-spawn-7.1.2\n\nbuild: bump cross-spawn from 7.0.6 to 7.1.2",
+      "timestamp": "2026-12-19T14:48:39Z",
+      "url": "https://github.com/UnitVectorY-Labs/delete-package-versions/commit/6023e0f156502a8e945912663cf527b1161bae27",
+      "is_merge": true
+    },
+    {
+      "sha": "b96fe675db2c874b245967f5f0624cd575b21951",
+      "author": "dependabot[bot]",
+      "message": "build: bump cross-spawn from 7.0.6 to 7.1.2\n\nBumps [cross-spawn](https://github.com/moxystudio/node-cross-spawn) from 7.0.6 to 7.1.2.\n- [Release notes](https://github.com/moxystudio/node-cross-spawn/releases)\n- [Changelog](https://github.com/moxystudio/node-cross-spawn/blob/master/CHANGELOG.md)\n- [Commits](https://github.com/moxystudio/node-cross-spawn/compare/v7.0.6...v7.1.2)\n\n---\nupdated-dependencies:\n- dependency-name: cross-spawn\n  dependency-version: 7.1.2\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-11T03:35:53Z",
+      "url": "https://github.com/UnitVectorY-Labs/delete-package-versions/commit/b96fe675db2c874b245967f5f0624cd575b21951",
+      "is_merge": false
+    },
+    {
+      "sha": "9b55332e0015b48bc1fc525136cfbde0a9dbd26b",
+      "author": "dependabot[bot]",
+      "message": "build: bump minimatch from 11.0.9 to 11.0.10\n\nBumps [minimatch](https://github.com/isaacs/minimatch) from 11.0.9 to 11.0.10.\n- [Release notes](https://github.com/isaacs/minimatch/releases)\n- [Changelog](https://github.com/isaacs/minimatch/blob/main/changelog.md)\n- [Commits](https://github.com/isaacs/minimatch/compare/v11.0.9...v11.0.10)\n\n---\nupdated-dependencies:\n- dependency-name: minimatch\n  dependency-version: 11.0.10\n  dependency-type: indirect\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-07T06:05:04Z",
+      "url": "https://github.com/UnitVectorY-Labs/delete-package-versions/commit/9b55332e0015b48bc1fc525136cfbde0a9dbd26b",
+      "is_merge": false
+    },
+    {
       "sha": "673c7ce9cb09fbcf296984d574dd8ee9abb10271",
       "author": "JaredHatfield",
       "message": "Merge pull request #10 from UnitVectorY-Labs/dependabot/npm_and_yarn/multi-f15f611930\n\nbuild: bump cookie and msw",

@@ -4,6 +4,39 @@
   "default_branch": "main",
   "latest_release_tag": "v0.5.5",
   "latest_release_time": "2026-12-10T23:17:16Z",
-  "unreleased_commits": [],
+  "unreleased_commits": [
+    {
+      "sha": "de7488a05bc8c658b459c712e7f935cd29dd251e",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #199 from UnitVectorY-Labs/migrate-json-v2-198\n\nMigrate JWT payload parsing to JSON v2",
+      "timestamp": "2026-12-19T15:02:51Z",
+      "url": "https://github.com/UnitVectorY-Labs/iapheaders/commit/de7488a05bc8c658b459c712e7f935cd29dd251e",
+      "is_merge": true
+    },
+    {
+      "sha": "bc768024492a9099a2c68bb99361fef90d15617d",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #215 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nchore(deps): bump the codeql group with 3 updates",
+      "timestamp": "2026-12-19T11:59:14Z",
+      "url": "https://github.com/UnitVectorY-Labs/iapheaders/commit/bc768024492a9099a2c68bb99361fef90d15617d",
+      "is_merge": true
+    },
+    {
+      "sha": "b8abead1e179d256ef8d8d7d53da099c337999e0",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:03:09Z",
+      "url": "https://github.com/UnitVectorY-Labs/iapheaders/commit/b8abead1e179d256ef8d8d7d53da099c337999e0",
+      "is_merge": false
+    },
+    {
+      "sha": "fdb2a96525123c1152daf0b1fe054cfd03b21687",
+      "author": "JaredHatfield",
+      "message": "Migrate JWT payload parsing to JSON v2",
+      "timestamp": "2026-11-11T01:56:54Z",
+      "url": "https://github.com/UnitVectorY-Labs/iapheaders/commit/fdb2a96525123c1152daf0b1fe054cfd03b21687",
+      "is_merge": false
+    }
+  ],
   "repository_url": "https://github.com/UnitVectorY-Labs/iapheaders"
 }

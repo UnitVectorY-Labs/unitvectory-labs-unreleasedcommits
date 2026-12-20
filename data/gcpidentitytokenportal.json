@@ -4,6 +4,63 @@
   "default_branch": "main",
   "latest_release_tag": "v0.6.0",
   "latest_release_time": "2026-12-10T23:17:08Z",
-  "unreleased_commits": [],
+  "unreleased_commits": [
+    {
+      "sha": "65b60cc7af6d83f4d080f5a19bc670347b827179",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #302 from UnitVectorY-Labs/migrate-json-v2-301\n\nMigrate application JSON handling to v2",
+      "timestamp": "2026-12-19T15:06:16Z",
+      "url": "https://github.com/UnitVectorY-Labs/gcpidentitytokenportal/commit/65b60cc7af6d83f4d080f5a19bc670347b827179",
+      "is_merge": true
+    },
+    {
+      "sha": "9e86285dfcd97f1503ca9d1db98e8697e855ff32",
+      "author": "JaredHatfield",
+      "message": "Merge remote-tracking branch 'origin/main' into migrate-json-v2-301",
+      "timestamp": "2026-12-19T15:02:59Z",
+      "url": "https://github.com/UnitVectorY-Labs/gcpidentitytokenportal/commit/9e86285dfcd97f1503ca9d1db98e8697e855ff32",
+      "is_merge": true
+    },
+    {
+      "sha": "72929b62340b919a8e09dcbf8f2a96d724a9b9b9",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #322 from UnitVectorY-Labs/dependabot/go_modules/google.golang.org/api-0.319.0\n\nchore(deps): bump google.golang.org/api from 0.317.0 to 0.319.0",
+      "timestamp": "2026-12-19T14:27:07Z",
+      "url": "https://github.com/UnitVectorY-Labs/gcpidentitytokenportal/commit/72929b62340b919a8e09dcbf8f2a96d724a9b9b9",
+      "is_merge": true
+    },
+    {
+      "sha": "44c0de9203441046601f860115882b9e3717d3bd",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #323 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nchore(deps): bump the codeql group with 3 updates",
+      "timestamp": "2026-12-19T11:59:14Z",
+      "url": "https://github.com/UnitVectorY-Labs/gcpidentitytokenportal/commit/44c0de9203441046601f860115882b9e3717d3bd",
+      "is_merge": true
+    },
+    {
+      "sha": "3348ba4ffd04e0df5112aa72e1feb64331d962f4",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:01:55Z",
+      "url": "https://github.com/UnitVectorY-Labs/gcpidentitytokenportal/commit/3348ba4ffd04e0df5112aa72e1feb64331d962f4",
+      "is_merge": false
+    },
+    {
+      "sha": "a133aed49ca38ad23445efefdd671cfd491fb17e",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump google.golang.org/api from 0.317.0 to 0.319.0\n\nBumps [google.golang.org/api](https://github.com/googleapis/google-api-go-client) from 0.317.0 to 0.319.0.\n- [Release notes](https://github.com/googleapis/google-api-go-client/releases)\n- [Changelog](https://github.com/googleapis/google-api-go-client/blob/main/CHANGES.md)\n- [Commits](https://github.com/googleapis/google-api-go-client/compare/v0.317.0...v0.319.0)\n\n---\nupdated-dependencies:\n- dependency-name: google.golang.org/api\n  dependency-version: 0.319.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:01:50Z",
+      "url": "https://github.com/UnitVectorY-Labs/gcpidentitytokenportal/commit/a133aed49ca38ad23445efefdd671cfd491fb17e",
+      "is_merge": false
+    },
+    {
+      "sha": "0597c5004b630ce7801e3fdc0114504ec1c47899",
+      "author": "JaredHatfield",
+      "message": "Migrate application JSON handling to v2",
+      "timestamp": "2026-11-11T01:46:48Z",
+      "url": "https://github.com/UnitVectorY-Labs/gcpidentitytokenportal/commit/0597c5004b630ce7801e3fdc0114504ec1c47899",
+      "is_merge": false
+    }
+  ],
   "repository_url": "https://github.com/UnitVectorY-Labs/gcpidentitytokenportal"
 }

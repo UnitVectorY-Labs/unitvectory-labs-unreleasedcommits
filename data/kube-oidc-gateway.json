@@ -6,6 +6,30 @@
   "latest_release_time": "2026-12-10T23:17:16Z",
   "unreleased_commits": [
     {
+      "sha": "50f2f12e8750894051f4d73c638fef4a72194d1a",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #141 from UnitVectorY-Labs/migrate-json-v2\n\nMigrate gateway JSON handling to v2",
+      "timestamp": "2026-12-19T14:45:19Z",
+      "url": "https://github.com/UnitVectorY-Labs/kube-oidc-gateway/commit/50f2f12e8750894051f4d73c638fef4a72194d1a",
+      "is_merge": true
+    },
+    {
+      "sha": "8b48971d95e89fb8b5e95ceb6f3897de727bb82c",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #158 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nchore(deps): bump the codeql group with 3 updates",
+      "timestamp": "2026-12-19T11:59:18Z",
+      "url": "https://github.com/UnitVectorY-Labs/kube-oidc-gateway/commit/8b48971d95e89fb8b5e95ceb6f3897de727bb82c",
+      "is_merge": true
+    },
+    {
+      "sha": "96da87719cea80a18a8cf17d7ffec9d91eaf4afb",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.6 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/819595899d1cfe1cc8699600736abce75d59edb3...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/analyze` from 4.39.6 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/819595899d1cfe1cc8699600736abce75d59edb3...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.6 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/819595899d1cfe1cc8699600736abce75d59edb3...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:10:38Z",
+      "url": "https://github.com/UnitVectorY-Labs/kube-oidc-gateway/commit/96da87719cea80a18a8cf17d7ffec9d91eaf4afb",
+      "is_merge": false
+    },
+    {
       "sha": "100ad4fde0563288b031b16669269d83ae46096e",
       "author": "JaredHatfield",
       "message": "Merge pull request #157 from UnitVectorY-Labs/dependabot/github_actions/codeql-dbaa36458d\n\nchore(deps): bump the codeql group with 3 updates",
@@ -19,6 +43,14 @@
       "message": "chore(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
       "timestamp": "2026-12-12T11:05:30Z",
       "url": "https://github.com/UnitVectorY-Labs/kube-oidc-gateway/commit/9efded77071aaf5c04d40f151cd5ebecd3fcb78b",
+      "is_merge": false
+    },
+    {
+      "sha": "bf6ab2969131e80b90c6db6b5336102efa1b13f9",
+      "author": "JaredHatfield",
+      "message": "Migrate gateway JSON handling to v2",
+      "timestamp": "2026-11-11T02:00:41Z",
+      "url": "https://github.com/UnitVectorY-Labs/kube-oidc-gateway/commit/bf6ab2969131e80b90c6db6b5336102efa1b13f9",
       "is_merge": false
     }
   ],

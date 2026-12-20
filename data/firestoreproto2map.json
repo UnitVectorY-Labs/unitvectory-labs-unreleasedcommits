@@ -6,6 +6,94 @@
   "latest_release_time": "2026-06-22T22:22:29Z",
   "unreleased_commits": [
     {
+      "sha": "deb23c43705371a9a8c122ed3431b45fd6839133",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #320 from UnitVectorY-Labs/dependabot/maven/org.apache.maven.plugins-maven-surefire-plugin-3.7.0\n\nchore(deps-dev): bump org.apache.maven.plugins:maven-surefire-plugin from 3.6.1 to 3.7.0",
+      "timestamp": "2026-12-19T15:03:19Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/deb23c43705371a9a8c122ed3431b45fd6839133",
+      "is_merge": true
+    },
+    {
+      "sha": "26a535cb0a0252bcfe797836055406d3382ff9a4",
+      "author": "JaredHatfield",
+      "message": "Merge branch 'main' into dependabot/maven/org.apache.maven.plugins-maven-surefire-plugin-3.7.0",
+      "timestamp": "2026-12-19T15:00:10Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/26a535cb0a0252bcfe797836055406d3382ff9a4",
+      "is_merge": true
+    },
+    {
+      "sha": "478f06c985f4af82da4325f2b289230e5fc832e4",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #321 from UnitVectorY-Labs/dependabot/maven/com.google.cloud-google-cloud-firestore-3.55.0\n\nchore(deps): bump com.google.cloud:google-cloud-firestore from 3.53.0 to 3.55.0",
+      "timestamp": "2026-12-19T14:58:28Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/478f06c985f4af82da4325f2b289230e5fc832e4",
+      "is_merge": true
+    },
+    {
+      "sha": "28299b65ef9941eb62166af46d95c8838175ab11",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #319 from UnitVectorY-Labs/dependabot/maven/com.google.cloud-google-cloudevent-types-0.18.0\n\nchore(deps): bump com.google.cloud:google-cloudevent-types from 0.17.1 to 0.18.0",
+      "timestamp": "2026-12-19T14:58:23Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/28299b65ef9941eb62166af46d95c8838175ab11",
+      "is_merge": true
+    },
+    {
+      "sha": "56803451d89cd2c8c099ffe8b1560006a72e1844",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #314 from UnitVectorY-Labs/dependabot/maven/org.junit.jupiter-junit-jupiter-api-5.14.5\n\nchore(deps-dev): bump org.junit.jupiter:junit-jupiter-api from 5.14.4 to 5.14.5",
+      "timestamp": "2026-12-19T14:58:19Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/56803451d89cd2c8c099ffe8b1560006a72e1844",
+      "is_merge": true
+    },
+    {
+      "sha": "26f565b277a7dca4a1b14987a0498390d5a3953b",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #322 from UnitVectorY-Labs/dependabot/github_actions/codeql-f5fdbd66be\n\nchore(deps): bump the codeql group with 4 updates",
+      "timestamp": "2026-12-19T11:59:14Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/26f565b277a7dca4a1b14987a0498390d5a3953b",
+      "is_merge": true
+    },
+    {
+      "sha": "aebd3baee3888f65dd0c474503191251798ad2c1",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump the codeql group with 4 updates\n\nBumps the codeql group with 4 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/autobuild](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/autobuild` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/autobuild\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:01:57Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/aebd3baee3888f65dd0c474503191251798ad2c1",
+      "is_merge": false
+    },
+    {
+      "sha": "37c12240d401ed7f45fbdc3a184443d2a240696c",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump com.google.cloud:google-cloud-firestore\n\nBumps [com.google.cloud:google-cloud-firestore](https://github.com/googleapis/google-cloud-java) from 3.53.0 to 3.55.0.\n- [Release notes](https://github.com/googleapis/google-cloud-java/releases)\n- [Changelog](https://github.com/googleapis/google-cloud-java/blob/main/java-document-ai/CHANGELOG.md)\n- [Commits](https://github.com/googleapis/google-cloud-java/commits)\n\n---\nupdated-dependencies:\n- dependency-name: com.google.cloud:google-cloud-firestore\n  dependency-version: 3.55.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:01:56Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/37c12240d401ed7f45fbdc3a184443d2a240696c",
+      "is_merge": false
+    },
+    {
+      "sha": "304068e9bc844c157b4517c061abeee40113f7cc",
+      "author": "dependabot[bot]",
+      "message": "chore(deps-dev): bump org.apache.maven.plugins:maven-surefire-plugin\n\nBumps [org.apache.maven.plugins:maven-surefire-plugin](https://github.com/apache/maven-surefire) from 3.6.1 to 3.7.0.\n- [Release notes](https://github.com/apache/maven-surefire/releases)\n- [Commits](https://github.com/apache/maven-surefire/compare/surefire-3.6.1...surefire-3.7.0)\n\n---\nupdated-dependencies:\n- dependency-name: org.apache.maven.plugins:maven-surefire-plugin\n  dependency-version: 3.7.0\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:01:50Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/304068e9bc844c157b4517c061abeee40113f7cc",
+      "is_merge": false
+    },
+    {
+      "sha": "febd43651f9bdd3d61704b23a50fd26b4a5bed5a",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump com.google.cloud:google-cloudevent-types\n\nBumps [com.google.cloud:google-cloudevent-types](https://github.com/googleapis/google-cloudevents-java) from 0.17.1 to 0.18.0.\n- [Release notes](https://github.com/googleapis/google-cloudevents-java/releases)\n- [Changelog](https://github.com/googleapis/google-cloudevents-java/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/googleapis/google-cloudevents-java/compare/v0.17.1...v0.18.0)\n\n---\nupdated-dependencies:\n- dependency-name: com.google.cloud:google-cloudevent-types\n  dependency-version: 0.18.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:01:45Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/febd43651f9bdd3d61704b23a50fd26b4a5bed5a",
+      "is_merge": false
+    },
+    {
+      "sha": "c9a52bc5b3a1fdf9319a6af2a42f6264eece7b90",
+      "author": "dependabot[bot]",
+      "message": "chore(deps-dev): bump org.junit.jupiter:junit-jupiter-api\n\nBumps [org.junit.jupiter:junit-jupiter-api](https://github.com/junit-team/junit-framework) from 5.14.4 to 5.14.5.\n- [Release notes](https://github.com/junit-team/junit-framework/releases)\n- [Commits](https://github.com/junit-team/junit-framework/compare/r5.14.4...r5.14.5)\n\n---\nupdated-dependencies:\n- dependency-name: org.junit.jupiter:junit-jupiter-api\n  dependency-version: 5.14.5\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-18T01:22:31Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/c9a52bc5b3a1fdf9319a6af2a42f6264eece7b90",
+      "is_merge": false
+    },
+    {
       "sha": "30f6b0327659924b21c6cb182649f2bd785d085a",
       "author": "JaredHatfield",
       "message": "Merge pull request #315 from UnitVectorY-Labs/dependabot/maven/org.junit-junit-bom-5.14.5\n\nchore(deps): bump org.junit:junit-bom from 5.14.4 to 5.14.5",

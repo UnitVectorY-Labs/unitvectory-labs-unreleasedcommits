@@ -6,6 +6,30 @@
   "latest_release_time": "2026-10-22T00:35:59Z",
   "unreleased_commits": [
     {
+      "sha": "f1c04fb422e26768e79956f5604f9b94c3277c26",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #68 from UnitVectorY-Labs/migrate-json-v2-67\n\nMigrate application JSON handling to v2",
+      "timestamp": "2026-12-19T15:02:58Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-chromadb-repo-search/commit/f1c04fb422e26768e79956f5604f9b94c3277c26",
+      "is_merge": true
+    },
+    {
+      "sha": "36dbdfadadb27744ff12043ebb9448e4c1342b8d",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #86 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nchore(deps): bump the codeql group with 3 updates",
+      "timestamp": "2026-12-19T11:59:22Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-chromadb-repo-search/commit/36dbdfadadb27744ff12043ebb9448e4c1342b8d",
+      "is_merge": true
+    },
+    {
+      "sha": "fc6b61e4b8e0916f29872bf8310b121ce6957ef7",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:07:26Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-chromadb-repo-search/commit/fc6b61e4b8e0916f29872bf8310b121ce6957ef7",
+      "is_merge": false
+    },
+    {
       "sha": "fe8b795345be4cc895f1d8c33949ee5f782e617d",
       "author": "JaredHatfield",
       "message": "Merge pull request #85 from UnitVectorY-Labs/dependabot/go_modules/github.com/modelcontextprotocol/go-sdk-1.9.1\n\nchore(deps): bump github.com/modelcontextprotocol/go-sdk from 1.8.0 to 1.9.1",
@@ -259,6 +283,14 @@
       "message": "Update Go version to v1.27.4",
       "timestamp": "2026-11-11T10:54:51Z",
       "url": "https://github.com/UnitVectorY-Labs/mcp-chromadb-repo-search/commit/f8bf63c8718853bd0cbbb2234973f9829bc4e52f",
+      "is_merge": false
+    },
+    {
+      "sha": "f00674d74c7820e198749fbeef1bb9c3b7d8f7b8",
+      "author": "JaredHatfield",
+      "message": "Migrate application JSON handling to v2",
+      "timestamp": "2026-11-11T02:01:09Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-chromadb-repo-search/commit/f00674d74c7820e198749fbeef1bb9c3b7d8f7b8",
       "is_merge": false
     },
     {

@@ -6,6 +6,30 @@
   "latest_release_time": "2026-11-08T19:43:38Z",
   "unreleased_commits": [
     {
+      "sha": "5ec2427faaa29cd812b6d0bd184a3fd809b7f4be",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #109 from UnitVectorY-Labs/migrate-json-v2-108\n\nMigrate JSON handling to v2",
+      "timestamp": "2026-12-19T14:57:15Z",
+      "url": "https://github.com/UnitVectorY-Labs/frontmatterkit/commit/5ec2427faaa29cd812b6d0bd184a3fd809b7f4be",
+      "is_merge": true
+    },
+    {
+      "sha": "580d0b1f73f70d317adc5dd060460d1bfeb35abd",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #125 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nbuild(deps): bump the codeql group with 3 updates",
+      "timestamp": "2026-12-19T11:59:22Z",
+      "url": "https://github.com/UnitVectorY-Labs/frontmatterkit/commit/580d0b1f73f70d317adc5dd060460d1bfeb35abd",
+      "is_merge": true
+    },
+    {
+      "sha": "e30972cc79f4115ebdda32b38e42d7b9fb61c7a2",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:05:28Z",
+      "url": "https://github.com/UnitVectorY-Labs/frontmatterkit/commit/e30972cc79f4115ebdda32b38e42d7b9fb61c7a2",
+      "is_merge": false
+    },
+    {
       "sha": "8b3e92f4e3a693dbf468e782a0b3df37100cda9d",
       "author": "JaredHatfield",
       "message": "Merge pull request #124 from UnitVectorY-Labs/repver/go-v1.27.5\n\nUpdate Go version to v1.27.5",
@@ -227,6 +251,14 @@
       "message": "Update Go version to v1.27.4",
       "timestamp": "2026-11-11T10:52:28Z",
       "url": "https://github.com/UnitVectorY-Labs/frontmatterkit/commit/273fcbe3737a8c5f7b83e79316a00dbcf35ac129",
+      "is_merge": false
+    },
+    {
+      "sha": "c40d88e417bf7f4fca25e97049c080bdd10867a0",
+      "author": "JaredHatfield",
+      "message": "Migrate JSON handling to v2",
+      "timestamp": "2026-11-11T01:38:42Z",
+      "url": "https://github.com/UnitVectorY-Labs/frontmatterkit/commit/c40d88e417bf7f4fca25e97049c080bdd10867a0",
       "is_merge": false
     }
   ],

@@ -4,6 +4,55 @@
   "default_branch": "main",
   "latest_release_tag": "v0.1.4",
   "latest_release_time": "2026-12-10T23:17:16Z",
-  "unreleased_commits": [],
+  "unreleased_commits": [
+    {
+      "sha": "4b76ca0ad5385e5ee2232485e28335d1ac81bbeb",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #118 from UnitVectorY-Labs/migrate-json-v2\n\nMigrate JSON processing to v2",
+      "timestamp": "2026-12-19T14:45:12Z",
+      "url": "https://github.com/UnitVectorY-Labs/jsonschemaprofiles/commit/4b76ca0ad5385e5ee2232485e28335d1ac81bbeb",
+      "is_merge": true
+    },
+    {
+      "sha": "0d7a275698b9d4434d8f5b4f2475b62b8d276a0a",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #136 from UnitVectorY-Labs/dependabot/go_modules/golang.org/x/text-0.45.0\n\nbuild(deps): bump golang.org/x/text from 0.44.0 to 0.45.0",
+      "timestamp": "2026-12-19T14:27:26Z",
+      "url": "https://github.com/UnitVectorY-Labs/jsonschemaprofiles/commit/0d7a275698b9d4434d8f5b4f2475b62b8d276a0a",
+      "is_merge": true
+    },
+    {
+      "sha": "1533f7ec1f12f3dd50572f623c75037fc22b9ab3",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #135 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nbuild(deps): bump the codeql group with 3 updates",
+      "timestamp": "2026-12-19T11:59:22Z",
+      "url": "https://github.com/UnitVectorY-Labs/jsonschemaprofiles/commit/1533f7ec1f12f3dd50572f623c75037fc22b9ab3",
+      "is_merge": true
+    },
+    {
+      "sha": "53208bd5feeaf30cd5a6218eb1e800ce9f6150e7",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump golang.org/x/text from 0.44.0 to 0.45.0\n\nBumps [golang.org/x/text](https://github.com/golang/text) from 0.44.0 to 0.45.0.\n- [Release notes](https://github.com/golang/text/releases)\n- [Commits](https://github.com/golang/text/compare/v0.44.0...v0.45.0)\n\n---\nupdated-dependencies:\n- dependency-name: golang.org/x/text\n  dependency-version: 0.45.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:04:36Z",
+      "url": "https://github.com/UnitVectorY-Labs/jsonschemaprofiles/commit/53208bd5feeaf30cd5a6218eb1e800ce9f6150e7",
+      "is_merge": false
+    },
+    {
+      "sha": "2d585dc26b8f6cab84e04abfa05967f548ffa91a",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:02:57Z",
+      "url": "https://github.com/UnitVectorY-Labs/jsonschemaprofiles/commit/2d585dc26b8f6cab84e04abfa05967f548ffa91a",
+      "is_merge": false
+    },
+    {
+      "sha": "f82c46142574f537a5f2cc4e6a414eb1f57e047d",
+      "author": "JaredHatfield",
+      "message": "Migrate JSON processing to v2",
+      "timestamp": "2026-11-11T02:00:46Z",
+      "url": "https://github.com/UnitVectorY-Labs/jsonschemaprofiles/commit/f82c46142574f537a5f2cc4e6a414eb1f57e047d",
+      "is_merge": false
+    }
+  ],
   "repository_url": "https://github.com/UnitVectorY-Labs/jsonschemaprofiles"
 }

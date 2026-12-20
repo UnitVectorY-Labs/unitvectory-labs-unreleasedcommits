@@ -6,6 +6,38 @@
   "latest_release_time": "2026-12-10T23:17:12Z",
   "unreleased_commits": [
     {
+      "sha": "750cd4b7c213c0f7572e377fdd90b86b8faefcce",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #113 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nbuild(deps): bump the codeql group with 3 updates",
+      "timestamp": "2026-12-19T11:59:22Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghscanscope/commit/750cd4b7c213c0f7572e377fdd90b86b8faefcce",
+      "is_merge": true
+    },
+    {
+      "sha": "3b7e1eca15f8f772060e14601a08a694d0a1eb0d",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.6 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/819595899d1cfe1cc8699600736abce75d59edb3...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/analyze` from 4.39.6 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/819595899d1cfe1cc8699600736abce75d59edb3...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.6 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/819595899d1cfe1cc8699600736abce75d59edb3...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:09:00Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghscanscope/commit/3b7e1eca15f8f772060e14601a08a694d0a1eb0d",
+      "is_merge": false
+    },
+    {
+      "sha": "6c9568456c9235b59ae8212bd04f43884cb1aa95",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #109 from UnitVectorY-Labs/dependabot/go_modules/modernc.org/sqlite-1.64.0\n\nbuild(deps): bump modernc.org/sqlite from 1.63.0 to 1.64.0",
+      "timestamp": "2026-12-19T10:37:55Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghscanscope/commit/6c9568456c9235b59ae8212bd04f43884cb1aa95",
+      "is_merge": true
+    },
+    {
+      "sha": "f4d829ec522175625cea17c3d71b28b0a60bdcb8",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump modernc.org/sqlite from 1.63.0 to 1.64.0\n\nBumps [modernc.org/sqlite](https://gitlab.com/cznic/sqlite) from 1.63.0 to 1.64.0.\n- [Release notes](https://gitlab.com/cznic/sqlite/tags)\n- [Changelog](https://gitlab.com/cznic/sqlite/blob/master/CHANGELOG.md)\n- [Commits](https://gitlab.com/cznic/sqlite/compare/v1.63.0...v1.64.0)\n\n---\nupdated-dependencies:\n- dependency-name: modernc.org/sqlite\n  dependency-version: 1.64.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-18T01:20:16Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghscanscope/commit/f4d829ec522175625cea17c3d71b28b0a60bdcb8",
+      "is_merge": false
+    },
+    {
       "sha": "952210a4ff3ff110f870c6353718cff9912fed35",
       "author": "JaredHatfield",
       "message": "Merge pull request #108 from UnitVectorY-Labs/dependabot/go_modules/github.com/pressly/goose/v3-3.30.2\n\nbuild(deps): bump github.com/pressly/goose/v3 from 3.30.0 to 3.30.2",

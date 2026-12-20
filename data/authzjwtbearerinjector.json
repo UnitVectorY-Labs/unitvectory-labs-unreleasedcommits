@@ -6,6 +6,54 @@
   "latest_release_time": "2026-12-10T23:17:08Z",
   "unreleased_commits": [
     {
+      "sha": "2a42354d306312a20e3bdec4ea801102ae2ff71b",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #235 from UnitVectorY-Labs/migrate-json-v2\n\nMigrate JSON handling to encoding/json/v2",
+      "timestamp": "2026-12-19T14:41:37Z",
+      "url": "https://github.com/UnitVectorY-Labs/authzjwtbearerinjector/commit/2a42354d306312a20e3bdec4ea801102ae2ff71b",
+      "is_merge": true
+    },
+    {
+      "sha": "90ff2d8a1b446bee7eb2a231e89e1bb0e8e6cf45",
+      "author": "JaredHatfield",
+      "message": "Merge remote-tracking branch 'origin/main' into migrate-json-v2",
+      "timestamp": "2026-12-19T14:40:08Z",
+      "url": "https://github.com/UnitVectorY-Labs/authzjwtbearerinjector/commit/90ff2d8a1b446bee7eb2a231e89e1bb0e8e6cf45",
+      "is_merge": true
+    },
+    {
+      "sha": "88e65a97547c0371b7aaf3d5896bd977866a1a7d",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #251 from UnitVectorY-Labs/dependabot/go_modules/google.golang.org/grpc-1.86.0\n\nchore(deps): bump google.golang.org/grpc from 1.85.1 to 1.86.0",
+      "timestamp": "2026-12-19T14:27:07Z",
+      "url": "https://github.com/UnitVectorY-Labs/authzjwtbearerinjector/commit/88e65a97547c0371b7aaf3d5896bd977866a1a7d",
+      "is_merge": true
+    },
+    {
+      "sha": "3dc328de8f63c752d9aaaa887555df7b1582d238",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #252 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nchore(deps): bump the codeql group with 3 updates",
+      "timestamp": "2026-12-19T11:59:14Z",
+      "url": "https://github.com/UnitVectorY-Labs/authzjwtbearerinjector/commit/3dc328de8f63c752d9aaaa887555df7b1582d238",
+      "is_merge": true
+    },
+    {
+      "sha": "b28d628cd7caa320421c7f6448bb719f97989239",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:02:07Z",
+      "url": "https://github.com/UnitVectorY-Labs/authzjwtbearerinjector/commit/b28d628cd7caa320421c7f6448bb719f97989239",
+      "is_merge": false
+    },
+    {
+      "sha": "2076099406b268659d63cd4655be0a9229763335",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump google.golang.org/grpc from 1.85.1 to 1.86.0\n\nBumps [google.golang.org/grpc](https://github.com/grpc/grpc-go) from 1.85.1 to 1.86.0.\n- [Release notes](https://github.com/grpc/grpc-go/releases)\n- [Commits](https://github.com/grpc/grpc-go/compare/v1.85.1...v1.86.0)\n\n---\nupdated-dependencies:\n- dependency-name: google.golang.org/grpc\n  dependency-version: 1.86.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-19T11:01:46Z",
+      "url": "https://github.com/UnitVectorY-Labs/authzjwtbearerinjector/commit/2076099406b268659d63cd4655be0a9229763335",
+      "is_merge": false
+    },
+    {
       "sha": "befb8a04774ca0726783a8feb73c22a283b77cc2",
       "author": "JaredHatfield",
       "message": "Merge pull request #250 from UnitVectorY-Labs/dependabot/go_modules/google.golang.org/grpc-1.85.1\n\nchore(deps): bump google.golang.org/grpc from 1.85.0 to 1.85.1",
@@ -19,6 +67,14 @@
       "message": "chore(deps): bump google.golang.org/grpc from 1.85.0 to 1.85.1\n\nBumps [google.golang.org/grpc](https://github.com/grpc/grpc-go) from 1.85.0 to 1.85.1.\n- [Release notes](https://github.com/grpc/grpc-go/releases)\n- [Commits](https://github.com/grpc/grpc-go/compare/v1.85.0...v1.85.1)\n\n---\nupdated-dependencies:\n- dependency-name: google.golang.org/grpc\n  dependency-version: 1.85.1\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
       "timestamp": "2026-12-12T11:01:36Z",
       "url": "https://github.com/UnitVectorY-Labs/authzjwtbearerinjector/commit/c9974428b342a195bc05786042ef7610d777b9e7",
+      "is_merge": false
+    },
+    {
+      "sha": "fa46046be02a2b648cc924724503b1470e6b8273",
+      "author": "JaredHatfield",
+      "message": "Migrate application JSON handling to v2",
+      "timestamp": "2026-11-11T01:33:08Z",
+      "url": "https://github.com/UnitVectorY-Labs/authzjwtbearerinjector/commit/fa46046be02a2b648cc924724503b1470e6b8273",
       "is_merge": false
     }
   ],
