@@ -6,6 +6,70 @@
   "latest_release_time": "2026-11-08T19:43:38Z",
   "unreleased_commits": [
     {
+      "sha": "e0cf410035b17a58255720abca7f2835a8a29a32",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #130 from UnitVectorY-Labs/gitrepoforge/dependabot-nosemgrep\n\ngitrepoforge: apply desired state for frontmatterkit",
+      "timestamp": "2026-12-26T14:12:43Z",
+      "url": "https://github.com/UnitVectorY-Labs/frontmatterkit/commit/e0cf410035b17a58255720abca7f2835a8a29a32",
+      "is_merge": true
+    },
+    {
+      "sha": "dfa23fa5404d5db05a26b9d7506da2d9528ce358",
+      "author": "JaredHatfield",
+      "message": "gitrepoforge: apply desired state for frontmatterkit",
+      "timestamp": "2026-12-26T14:09:21Z",
+      "url": "https://github.com/UnitVectorY-Labs/frontmatterkit/commit/dfa23fa5404d5db05a26b9d7506da2d9528ce358",
+      "is_merge": false
+    },
+    {
+      "sha": "65230dde8b7633d5ff16ef33ab5e57fe4ffb8366",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #128 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable.yml-2.8.1\n\nbuild(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:51:34Z",
+      "url": "https://github.com/UnitVectorY-Labs/frontmatterkit/commit/65230dde8b7633d5ff16ef33ab5e57fe4ffb8366",
+      "is_merge": true
+    },
+    {
+      "sha": "a4ad0b466e0c839c1fc6626f66f695dcc4524bd9",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #126 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable-pr.yml-2.8.1\n\nbuild(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:29:10Z",
+      "url": "https://github.com/UnitVectorY-Labs/frontmatterkit/commit/a4ad0b466e0c839c1fc6626f66f695dcc4524bd9",
+      "is_merge": true
+    },
+    {
+      "sha": "4d268466cccb601b456291fb7f741a21df21cde9",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #127 from UnitVectorY-Labs/dependabot/github_actions/UnitVectorY-Labs/chromadb-repo-indexer-1.2.4\n\nbuild(deps): bump UnitVectorY-Labs/chromadb-repo-indexer from 1.2.3 to 1.2.4",
+      "timestamp": "2026-12-26T11:40:31Z",
+      "url": "https://github.com/UnitVectorY-Labs/frontmatterkit/commit/4d268466cccb601b456291fb7f741a21df21cde9",
+      "is_merge": true
+    },
+    {
+      "sha": "9a97d2a24ead02b6ee088b4cef8451241f928489",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:14:00Z",
+      "url": "https://github.com/UnitVectorY-Labs/frontmatterkit/commit/9a97d2a24ead02b6ee088b4cef8451241f928489",
+      "is_merge": false
+    },
+    {
+      "sha": "7759488fa92f83fdb7010e52d2bacda681879f29",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump UnitVectorY-Labs/chromadb-repo-indexer\n\nBumps [UnitVectorY-Labs/chromadb-repo-indexer](https://github.com/unitvectory-labs/chromadb-repo-indexer) from 1.2.3 to 1.2.4.\n- [Release notes](https://github.com/unitvectory-labs/chromadb-repo-indexer/releases)\n- [Commits](https://github.com/unitvectory-labs/chromadb-repo-indexer/compare/9524dea066d587a9a0e314f0fa1140da85c3e9c0...853f2d566eb32a069e153dd8705dd51e8ba61caa)\n\n---\nupdated-dependencies:\n- dependency-name: UnitVectorY-Labs/chromadb-repo-indexer\n  dependency-version: 1.2.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:13:58Z",
+      "url": "https://github.com/UnitVectorY-Labs/frontmatterkit/commit/7759488fa92f83fdb7010e52d2bacda681879f29",
+      "is_merge": false
+    },
+    {
+      "sha": "db0af4c2d700fa5c8dc232221ba6943b8216c0bf",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:13:53Z",
+      "url": "https://github.com/UnitVectorY-Labs/frontmatterkit/commit/db0af4c2d700fa5c8dc232221ba6943b8216c0bf",
+      "is_merge": false
+    },
+    {
       "sha": "5ec2427faaa29cd812b6d0bd184a3fd809b7f4be",
       "author": "JaredHatfield",
       "message": "Merge pull request #109 from UnitVectorY-Labs/migrate-json-v2-108\n\nMigrate JSON handling to v2",

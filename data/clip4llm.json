@@ -6,6 +6,54 @@
   "latest_release_time": "2026-10-06T21:41:33Z",
   "unreleased_commits": [
     {
+      "sha": "8aea52601418a42de056d88f3ed4f9a729ebad91",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #172 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable.yml-2.8.1\n\nbuild(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:47:13Z",
+      "url": "https://github.com/UnitVectorY-Labs/clip4llm/commit/8aea52601418a42de056d88f3ed4f9a729ebad91",
+      "is_merge": true
+    },
+    {
+      "sha": "a8f3b7252b1512da18f79a1ce1c120f72acca8b9",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #173 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable-pr.yml-2.8.1\n\nbuild(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:24:41Z",
+      "url": "https://github.com/UnitVectorY-Labs/clip4llm/commit/a8f3b7252b1512da18f79a1ce1c120f72acca8b9",
+      "is_merge": true
+    },
+    {
+      "sha": "f347abea221066d0dfff65c36363c6a14ad2a442",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #171 from UnitVectorY-Labs/dependabot/github_actions/UnitVectorY-Labs/chromadb-repo-indexer-1.2.4\n\nbuild(deps): bump UnitVectorY-Labs/chromadb-repo-indexer from 1.2.3 to 1.2.4",
+      "timestamp": "2026-12-26T11:35:33Z",
+      "url": "https://github.com/UnitVectorY-Labs/clip4llm/commit/f347abea221066d0dfff65c36363c6a14ad2a442",
+      "is_merge": true
+    },
+    {
+      "sha": "915cee8f260e699989ec27567ff2975577af78c7",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:03:05Z",
+      "url": "https://github.com/UnitVectorY-Labs/clip4llm/commit/915cee8f260e699989ec27567ff2975577af78c7",
+      "is_merge": false
+    },
+    {
+      "sha": "6d2e83e55e2aef57a53b6c8c2604b3f8faba4e14",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:02:01Z",
+      "url": "https://github.com/UnitVectorY-Labs/clip4llm/commit/6d2e83e55e2aef57a53b6c8c2604b3f8faba4e14",
+      "is_merge": false
+    },
+    {
+      "sha": "710739c13261acfe7ae27e8b96d8c03990040028",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump UnitVectorY-Labs/chromadb-repo-indexer\n\nBumps [UnitVectorY-Labs/chromadb-repo-indexer](https://github.com/unitvectory-labs/chromadb-repo-indexer) from 1.2.3 to 1.2.4.\n- [Release notes](https://github.com/unitvectory-labs/chromadb-repo-indexer/releases)\n- [Commits](https://github.com/unitvectory-labs/chromadb-repo-indexer/compare/9524dea066d587a9a0e314f0fa1140da85c3e9c0...853f2d566eb32a069e153dd8705dd51e8ba61caa)\n\n---\nupdated-dependencies:\n- dependency-name: UnitVectorY-Labs/chromadb-repo-indexer\n  dependency-version: 1.2.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:01:54Z",
+      "url": "https://github.com/UnitVectorY-Labs/clip4llm/commit/710739c13261acfe7ae27e8b96d8c03990040028",
+      "is_merge": false
+    },
+    {
       "sha": "76cb03edc3cbd0729f6903c6420a770ce4bc9e2b",
       "author": "JaredHatfield",
       "message": "Merge pull request #170 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nbuild(deps): bump the codeql group with 3 updates",

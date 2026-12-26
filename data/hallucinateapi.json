@@ -6,6 +6,94 @@
   "latest_release_time": "2026-12-10T23:17:14Z",
   "unreleased_commits": [
     {
+      "sha": "8eff84398790ee8a87516fec29abc9956d128def",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #165 from UnitVectorY-Labs/migrate-json-v2-164\n\nMigrate application JSON handling to v2",
+      "timestamp": "2026-12-26T16:33:36Z",
+      "url": "https://github.com/UnitVectorY-Labs/hallucinateapi/commit/8eff84398790ee8a87516fec29abc9956d128def",
+      "is_merge": true
+    },
+    {
+      "sha": "e92eea52f2c3d185ef03d83cb05f79b7eb9be00b",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #198 from UnitVectorY-Labs/dependabot/go_modules/github.com/pb33f/libopenapi-0.46.0\n\nbuild(deps): bump github.com/pb33f/libopenapi from 0.45.5 to 0.46.0",
+      "timestamp": "2026-12-26T13:40:15Z",
+      "url": "https://github.com/UnitVectorY-Labs/hallucinateapi/commit/e92eea52f2c3d185ef03d83cb05f79b7eb9be00b",
+      "is_merge": true
+    },
+    {
+      "sha": "7adea9799dea0b37134b5b07655d7328ad37531b",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #196 from UnitVectorY-Labs/dependabot/github_actions/unitvectory-labs/kuberollouttrigger-action-0.4.2\n\nbuild(deps): bump unitvectory-labs/kuberollouttrigger-action from 0.4.1 to 0.4.2",
+      "timestamp": "2026-12-26T13:16:32Z",
+      "url": "https://github.com/UnitVectorY-Labs/hallucinateapi/commit/7adea9799dea0b37134b5b07655d7328ad37531b",
+      "is_merge": true
+    },
+    {
+      "sha": "b5e0781340903a754a672872628c0f727824828b",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #195 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable.yml-2.8.1\n\nbuild(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:51:22Z",
+      "url": "https://github.com/UnitVectorY-Labs/hallucinateapi/commit/b5e0781340903a754a672872628c0f727824828b",
+      "is_merge": true
+    },
+    {
+      "sha": "121c120c4de0b9610440206d1c51934f992dd0bd",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #197 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable-pr.yml-2.8.1\n\nbuild(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:28:57Z",
+      "url": "https://github.com/UnitVectorY-Labs/hallucinateapi/commit/121c120c4de0b9610440206d1c51934f992dd0bd",
+      "is_merge": true
+    },
+    {
+      "sha": "1d23fc041af670c81c902d049c15b48815838380",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #194 from UnitVectorY-Labs/dependabot/github_actions/UnitVectorY-Labs/chromadb-repo-indexer-1.2.4\n\nbuild(deps): bump UnitVectorY-Labs/chromadb-repo-indexer from 1.2.3 to 1.2.4",
+      "timestamp": "2026-12-26T11:40:04Z",
+      "url": "https://github.com/UnitVectorY-Labs/hallucinateapi/commit/1d23fc041af670c81c902d049c15b48815838380",
+      "is_merge": true
+    },
+    {
+      "sha": "e1f41113cfa10adc4063b0deb8d81d1c8643f701",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump github.com/pb33f/libopenapi from 0.45.5 to 0.46.0\n\nBumps [github.com/pb33f/libopenapi](https://github.com/pb33f/libopenapi) from 0.45.5 to 0.46.0.\n- [Release notes](https://github.com/pb33f/libopenapi/releases)\n- [Commits](https://github.com/pb33f/libopenapi/compare/v0.45.5...v0.46.0)\n\n---\nupdated-dependencies:\n- dependency-name: github.com/pb33f/libopenapi\n  dependency-version: 0.46.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:15:48Z",
+      "url": "https://github.com/UnitVectorY-Labs/hallucinateapi/commit/e1f41113cfa10adc4063b0deb8d81d1c8643f701",
+      "is_merge": false
+    },
+    {
+      "sha": "78f934d579bd0ca1f57c84c41f77ed7f209dced8",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:10:38Z",
+      "url": "https://github.com/UnitVectorY-Labs/hallucinateapi/commit/78f934d579bd0ca1f57c84c41f77ed7f209dced8",
+      "is_merge": false
+    },
+    {
+      "sha": "be35409b29d1c94f9f8b09091dd97225e37ac1d6",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump unitvectory-labs/kuberollouttrigger-action\n\nBumps [unitvectory-labs/kuberollouttrigger-action](https://github.com/unitvectory-labs/kuberollouttrigger-action) from 0.4.1 to 0.4.2.\n- [Release notes](https://github.com/unitvectory-labs/kuberollouttrigger-action/releases)\n- [Commits](https://github.com/unitvectory-labs/kuberollouttrigger-action/compare/3a4ddefe0b99b926e28a9b7c38032388979648fb...e97df98d378b61c395d799ec8cb9557ab505656d)\n\n---\nupdated-dependencies:\n- dependency-name: unitvectory-labs/kuberollouttrigger-action\n  dependency-version: 0.4.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:10:37Z",
+      "url": "https://github.com/UnitVectorY-Labs/hallucinateapi/commit/be35409b29d1c94f9f8b09091dd97225e37ac1d6",
+      "is_merge": false
+    },
+    {
+      "sha": "fa10b436e0fbb6c74e12938719826e64529a8880",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:10:34Z",
+      "url": "https://github.com/UnitVectorY-Labs/hallucinateapi/commit/fa10b436e0fbb6c74e12938719826e64529a8880",
+      "is_merge": false
+    },
+    {
+      "sha": "c1b07754c4f425c3889edc5f8f9e0cb75601dab1",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump UnitVectorY-Labs/chromadb-repo-indexer\n\nBumps [UnitVectorY-Labs/chromadb-repo-indexer](https://github.com/unitvectory-labs/chromadb-repo-indexer) from 1.2.3 to 1.2.4.\n- [Release notes](https://github.com/unitvectory-labs/chromadb-repo-indexer/releases)\n- [Commits](https://github.com/unitvectory-labs/chromadb-repo-indexer/compare/9524dea066d587a9a0e314f0fa1140da85c3e9c0...853f2d566eb32a069e153dd8705dd51e8ba61caa)\n\n---\nupdated-dependencies:\n- dependency-name: UnitVectorY-Labs/chromadb-repo-indexer\n  dependency-version: 1.2.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:10:31Z",
+      "url": "https://github.com/UnitVectorY-Labs/hallucinateapi/commit/c1b07754c4f425c3889edc5f8f9e0cb75601dab1",
+      "is_merge": false
+    },
+    {
       "sha": "3f23657273b5c97bc7f85decf4021c184fdf70aa",
       "author": "JaredHatfield",
       "message": "Merge pull request #192 from UnitVectorY-Labs/dependabot/go_modules/github.com/pb33f/libopenapi-0.45.5\n\nbuild(deps): bump github.com/pb33f/libopenapi from 0.45.2 to 0.45.5",
@@ -83,6 +171,14 @@
       "message": "build(deps): bump github.com/pb33f/libopenapi from 0.42.4 to 0.45.2\n\nBumps [github.com/pb33f/libopenapi](https://github.com/pb33f/libopenapi) from 0.42.4 to 0.45.2.\n- [Release notes](https://github.com/pb33f/libopenapi/releases)\n- [Commits](https://github.com/pb33f/libopenapi/compare/v0.42.4...v0.45.2)\n\n---\nupdated-dependencies:\n- dependency-name: github.com/pb33f/libopenapi\n  dependency-version: 0.45.2\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
       "timestamp": "2026-12-05T11:03:06Z",
       "url": "https://github.com/UnitVectorY-Labs/hallucinateapi/commit/7189b7d4ed375b2d52032af0ee8962c0a3e95ada",
+      "is_merge": false
+    },
+    {
+      "sha": "877f52fea9db137f249281b969a2e1c293096f55",
+      "author": "JaredHatfield",
+      "message": "Migrate application JSON handling to v2",
+      "timestamp": "2026-11-11T01:59:00Z",
+      "url": "https://github.com/UnitVectorY-Labs/hallucinateapi/commit/877f52fea9db137f249281b969a2e1c293096f55",
       "is_merge": false
     }
   ],

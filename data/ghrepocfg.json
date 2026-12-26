@@ -6,6 +6,86 @@
   "latest_release_time": "2026-12-10T23:17:12Z",
   "unreleased_commits": [
     {
+      "sha": "e72026f86150fa659a6061025dde276642356017",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #21 from UnitVectorY-Labs/feat/resolve-diff-commands\n\nAdd resolve and diff commands with policy layer merging and semantic config comparison",
+      "timestamp": "2026-12-26T16:44:36Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghrepocfg/commit/e72026f86150fa659a6061025dde276642356017",
+      "is_merge": true
+    },
+    {
+      "sha": "9781566792162bbf9e9a813cbf2a1e4dd13ee35a",
+      "author": "JaredHatfield",
+      "message": "Fix non-deterministic JSON marshaling in GitHub API requests\n\nUse json.Deterministic(true) when marshaling request bodies in internal/github/client.go so map payloads serialize in stable key order (fixing TestSetCustomPropertyRequestShape flakiness under encoding/json/v2).",
+      "timestamp": "2026-12-26T16:43:18Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghrepocfg/commit/9781566792162bbf9e9a813cbf2a1e4dd13ee35a",
+      "is_merge": false
+    },
+    {
+      "sha": "db5bd315fb93c049ef2cdc70586e503f70fcce0e",
+      "author": "JaredHatfield",
+      "message": "Add resolve and diff commands with policy layer merging and semantic config comparison\n\nIntroduce two new offline commands:\n\n- resolve: merge layered configuration files (least specific first)\n  with optional per-layer constraint files, producing a resolved\n  configuration via the new internal/policy package\n- diff: semantically compare two configuration files, with optional\n  JSON output, using a canonical representation in internal/config\n  that preserves nil-vs-empty pointer semantics\n\nUse encoding/json/v2 and encoding/json/jsontext throughout, handle\nencrypted repository secret sections (actions, agents, codespaces,\ndependabot) with case-insensitive canonical names and repository\ntargets, and add per-command documentation under docs/commands/.",
+      "timestamp": "2026-12-26T16:40:48Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghrepocfg/commit/db5bd315fb93c049ef2cdc70586e503f70fcce0e",
+      "is_merge": false
+    },
+    {
+      "sha": "6390c1a265d11d6c496e2a0706801df2e8fda175",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #49 from UnitVectorY-Labs/fix/json-v2-migration\n\nMigrate application JSON handling to v2",
+      "timestamp": "2026-12-26T16:33:27Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghrepocfg/commit/6390c1a265d11d6c496e2a0706801df2e8fda175",
+      "is_merge": true
+    },
+    {
+      "sha": "5cc71e93d6433e36298d94c9632b76f6f212bec4",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #68 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable.yml-2.8.1\n\nbuild(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:52:22Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghrepocfg/commit/5cc71e93d6433e36298d94c9632b76f6f212bec4",
+      "is_merge": true
+    },
+    {
+      "sha": "ec80123b85a631ee699fdfe9ad681033b2cf70d6",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #70 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable-pr.yml-2.8.1\n\nbuild(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:30:01Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghrepocfg/commit/ec80123b85a631ee699fdfe9ad681033b2cf70d6",
+      "is_merge": true
+    },
+    {
+      "sha": "4d1395aae8cedd4be9df7ae3c80f74bf56069cdf",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #69 from UnitVectorY-Labs/dependabot/github_actions/UnitVectorY-Labs/chromadb-repo-indexer-1.2.4\n\nbuild(deps): bump UnitVectorY-Labs/chromadb-repo-indexer from 1.2.3 to 1.2.4",
+      "timestamp": "2026-12-26T11:41:23Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghrepocfg/commit/4d1395aae8cedd4be9df7ae3c80f74bf56069cdf",
+      "is_merge": true
+    },
+    {
+      "sha": "a339c83367b962afca43f2df967278fc9faecb78",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:08:40Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghrepocfg/commit/a339c83367b962afca43f2df967278fc9faecb78",
+      "is_merge": false
+    },
+    {
+      "sha": "a2f9b932ae80ed124ea595e23fa421488655c1a9",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump UnitVectorY-Labs/chromadb-repo-indexer\n\nBumps [UnitVectorY-Labs/chromadb-repo-indexer](https://github.com/unitvectory-labs/chromadb-repo-indexer) from 1.2.3 to 1.2.4.\n- [Release notes](https://github.com/unitvectory-labs/chromadb-repo-indexer/releases)\n- [Commits](https://github.com/unitvectory-labs/chromadb-repo-indexer/compare/9524dea066d587a9a0e314f0fa1140da85c3e9c0...853f2d566eb32a069e153dd8705dd51e8ba61caa)\n\n---\nupdated-dependencies:\n- dependency-name: UnitVectorY-Labs/chromadb-repo-indexer\n  dependency-version: 1.2.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:08:39Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghrepocfg/commit/a2f9b932ae80ed124ea595e23fa421488655c1a9",
+      "is_merge": false
+    },
+    {
+      "sha": "8eca1a0a30ca166cbf63c0d50bb5bb396eaff7c2",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:08:29Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghrepocfg/commit/8eca1a0a30ca166cbf63c0d50bb5bb396eaff7c2",
+      "is_merge": false
+    },
+    {
       "sha": "853d73647f8082bddc1db201547aca472be67823",
       "author": "JaredHatfield",
       "message": "Merge pull request #67 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nbuild(deps): bump the codeql group with 3 updates",
@@ -35,6 +115,14 @@
       "message": "build(deps): bump the codeql group with 3 updates\n\nBumps the codeql group with 3 updates: [github/codeql-action/init](https://github.com/github/codeql-action), [github/codeql-action/analyze](https://github.com/github/codeql-action) and [github/codeql-action/upload-sarif](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\nUpdates `github/codeql-action/analyze` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\nUpdates `github/codeql-action/upload-sarif` from 4.39.5 to 4.39.6\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/915412ff23e8b7659517e607487dbeae018f2934...819595899d1cfe1cc8699600736abce75d59edb3)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n- dependency-name: github/codeql-action/upload-sarif\n  dependency-version: 4.39.6\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: codeql\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
       "timestamp": "2026-12-12T11:05:05Z",
       "url": "https://github.com/UnitVectorY-Labs/ghrepocfg/commit/f40b38c4538e77a906d45d70aba8c52bab0c7f10",
+      "is_merge": false
+    },
+    {
+      "sha": "b4fcd9b94740c6dda7a86a5c2bbde8ccefafd38b",
+      "author": "JaredHatfield",
+      "message": "Migrate application JSON handling to v2",
+      "timestamp": "2026-11-11T02:03:03Z",
+      "url": "https://github.com/UnitVectorY-Labs/ghrepocfg/commit/b4fcd9b94740c6dda7a86a5c2bbde8ccefafd38b",
       "is_merge": false
     }
   ],

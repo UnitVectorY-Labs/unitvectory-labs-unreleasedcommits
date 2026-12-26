@@ -6,6 +6,86 @@
   "latest_release_time": "2026-12-10T23:17:08Z",
   "unreleased_commits": [
     {
+      "sha": "0d48273c557edd98b2547a48ace2751c14d4ce4f",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #306 from UnitVectorY-Labs/gitrepoforge/dependabot-nosemgrep\n\ngitrepoforge: apply desired state for firestore-batch-incrementer",
+      "timestamp": "2026-12-26T14:12:43Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/0d48273c557edd98b2547a48ace2751c14d4ce4f",
+      "is_merge": true
+    },
+    {
+      "sha": "3129ce0e9695ae2aef73504eac763dfe6bba061c",
+      "author": "JaredHatfield",
+      "message": "gitrepoforge: apply desired state for firestore-batch-incrementer",
+      "timestamp": "2026-12-26T14:09:18Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/3129ce0e9695ae2aef73504eac763dfe6bba061c",
+      "is_merge": false
+    },
+    {
+      "sha": "5b5b84d312ec76d57194e33c344fa28a08a551cb",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #303 from UnitVectorY-Labs/dependabot/github_actions/unitvectory-labs/kuberollouttrigger-action-0.4.2\n\nchore(deps): bump unitvectory-labs/kuberollouttrigger-action from 0.4.1 to 0.4.2",
+      "timestamp": "2026-12-26T13:15:48Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/5b5b84d312ec76d57194e33c344fa28a08a551cb",
+      "is_merge": true
+    },
+    {
+      "sha": "fef3488a2164479c41edb2d564abdc6763f368e0",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump unitvectory-labs/kuberollouttrigger-action\n\nBumps [unitvectory-labs/kuberollouttrigger-action](https://github.com/unitvectory-labs/kuberollouttrigger-action) from 0.4.1 to 0.4.2.\n- [Release notes](https://github.com/unitvectory-labs/kuberollouttrigger-action/releases)\n- [Commits](https://github.com/unitvectory-labs/kuberollouttrigger-action/compare/3a4ddefe0b99b926e28a9b7c38032388979648fb...e97df98d378b61c395d799ec8cb9557ab505656d)\n\n---\nupdated-dependencies:\n- dependency-name: unitvectory-labs/kuberollouttrigger-action\n  dependency-version: 0.4.2\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T12:51:32Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/fef3488a2164479c41edb2d564abdc6763f368e0",
+      "is_merge": false
+    },
+    {
+      "sha": "a7d9cb6a5251d3f5dc47718ca71bf47452428c6c",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #304 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable.yml-2.8.1\n\nchore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:49:10Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/a7d9cb6a5251d3f5dc47718ca71bf47452428c6c",
+      "is_merge": true
+    },
+    {
+      "sha": "faee23c8c522cfa0510a231fb905dab93f372f56",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T12:32:12Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/faee23c8c522cfa0510a231fb905dab93f372f56",
+      "is_merge": false
+    },
+    {
+      "sha": "95a176aab1dd44ed4064804f7c9747ef6669602b",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #301 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable-pr.yml-2.8.1\n\nchore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:26:41Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/95a176aab1dd44ed4064804f7c9747ef6669602b",
+      "is_merge": true
+    },
+    {
+      "sha": "1dc3b3972c5185264584f10276c411f36211d9c5",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:43:04Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/1dc3b3972c5185264584f10276c411f36211d9c5",
+      "is_merge": false
+    },
+    {
+      "sha": "a4d3cd5d42a3f7405468c6d35bf5892c00d8d5f2",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #302 from UnitVectorY-Labs/dependabot/github_actions/UnitVectorY-Labs/chromadb-repo-indexer-1.2.4\n\nchore(deps): bump UnitVectorY-Labs/chromadb-repo-indexer from 1.2.3 to 1.2.4",
+      "timestamp": "2026-12-26T11:37:36Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/a4d3cd5d42a3f7405468c6d35bf5892c00d8d5f2",
+      "is_merge": true
+    },
+    {
+      "sha": "fc0d18f28cfd1741d348a591005d00f0c6539dcd",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump UnitVectorY-Labs/chromadb-repo-indexer\n\nBumps [UnitVectorY-Labs/chromadb-repo-indexer](https://github.com/unitvectory-labs/chromadb-repo-indexer) from 1.2.3 to 1.2.4.\n- [Release notes](https://github.com/unitvectory-labs/chromadb-repo-indexer/releases)\n- [Commits](https://github.com/unitvectory-labs/chromadb-repo-indexer/compare/9524dea066d587a9a0e314f0fa1140da85c3e9c0...853f2d566eb32a069e153dd8705dd51e8ba61caa)\n\n---\nupdated-dependencies:\n- dependency-name: UnitVectorY-Labs/chromadb-repo-indexer\n  dependency-version: 1.2.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:12:27Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestore-batch-incrementer/commit/fc0d18f28cfd1741d348a591005d00f0c6539dcd",
+      "is_merge": false
+    },
+    {
       "sha": "5f8f41c731f99fe6d8ca3694e54e955087a19798",
       "author": "JaredHatfield",
       "message": "Merge pull request #297 from UnitVectorY-Labs/dependabot/go_modules/cloud.google.com/go/firestore-1.30.0\n\nchore(deps): bump cloud.google.com/go/firestore from 1.29.2 to 1.30.0",

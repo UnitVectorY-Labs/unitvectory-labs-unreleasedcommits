@@ -6,6 +6,70 @@
   "latest_release_time": "2026-09-03T09:52:31Z",
   "unreleased_commits": [
     {
+      "sha": "fbfdea7072050acb00cf8f0e8de183c57e815c9d",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #34 from UnitVectorY-Labs/copilot/analyze-implementation-gaps\n\nFix 4 implementation gaps found via adversarial testing; improve coverage to 100%",
+      "timestamp": "2026-12-26T16:40:19Z",
+      "url": "https://github.com/UnitVectorY-Labs/isplaintextfile/commit/fbfdea7072050acb00cf8f0e8de183c57e815c9d",
+      "is_merge": true
+    },
+    {
+      "sha": "7af1926c5dd5e2876c87862cd044e6dc32c31867",
+      "author": "JaredHatfield",
+      "message": "Fix preview validation, DEL control detection, and UTF-8 boundary handling\n\n- Validate maxKB <= 0 in FilePreview and ReaderPreview (before opening the file) and return (false, err)\n- Detect DEL (0x7F) as a control character in isBufferPlaintext\n- In preview mode, trim a trailing incomplete UTF-8 sequence only when the maxKB*1024 read limit was reached and the trailing bytes form a valid RFC 3629 incomplete UTF-8 prefix\n- Add focused unit tests covering all fixes and edge cases (100% statement coverage)",
+      "timestamp": "2026-12-26T16:39:01Z",
+      "url": "https://github.com/UnitVectorY-Labs/isplaintextfile/commit/7af1926c5dd5e2876c87862cd044e6dc32c31867",
+      "is_merge": false
+    },
+    {
+      "sha": "30e40464dee8c0f3f02a8524176f7ee77525f993",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #141 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable.yml-2.8.1\n\nbuild(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:48:58Z",
+      "url": "https://github.com/UnitVectorY-Labs/isplaintextfile/commit/30e40464dee8c0f3f02a8524176f7ee77525f993",
+      "is_merge": true
+    },
+    {
+      "sha": "5b3a8c5742b208397d6a9bac10eb1989ec89b925",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T12:30:25Z",
+      "url": "https://github.com/UnitVectorY-Labs/isplaintextfile/commit/5b3a8c5742b208397d6a9bac10eb1989ec89b925",
+      "is_merge": false
+    },
+    {
+      "sha": "a2560c6cd2cc0fb1dede6f0cb5eef8ec395c9a82",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #142 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable-pr.yml-2.8.1\n\nbuild(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:26:29Z",
+      "url": "https://github.com/UnitVectorY-Labs/isplaintextfile/commit/a2560c6cd2cc0fb1dede6f0cb5eef8ec395c9a82",
+      "is_merge": true
+    },
+    {
+      "sha": "2e1618a7224ce2b002f8fe97c8e80b2ec112a907",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:43:26Z",
+      "url": "https://github.com/UnitVectorY-Labs/isplaintextfile/commit/2e1618a7224ce2b002f8fe97c8e80b2ec112a907",
+      "is_merge": false
+    },
+    {
+      "sha": "9a731db8ed4c1bdcd8a9832aa409c9456bfa58af",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #143 from UnitVectorY-Labs/dependabot/github_actions/UnitVectorY-Labs/chromadb-repo-indexer-1.2.4\n\nbuild(deps): bump UnitVectorY-Labs/chromadb-repo-indexer from 1.2.3 to 1.2.4",
+      "timestamp": "2026-12-26T11:37:21Z",
+      "url": "https://github.com/UnitVectorY-Labs/isplaintextfile/commit/9a731db8ed4c1bdcd8a9832aa409c9456bfa58af",
+      "is_merge": true
+    },
+    {
+      "sha": "b31393ddf6507e4bdb2647826a9426ce4dae4ac7",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump UnitVectorY-Labs/chromadb-repo-indexer\n\nBumps [UnitVectorY-Labs/chromadb-repo-indexer](https://github.com/unitvectory-labs/chromadb-repo-indexer) from 1.2.3 to 1.2.4.\n- [Release notes](https://github.com/unitvectory-labs/chromadb-repo-indexer/releases)\n- [Commits](https://github.com/unitvectory-labs/chromadb-repo-indexer/compare/9524dea066d587a9a0e314f0fa1140da85c3e9c0...853f2d566eb32a069e153dd8705dd51e8ba61caa)\n\n---\nupdated-dependencies:\n- dependency-name: UnitVectorY-Labs/chromadb-repo-indexer\n  dependency-version: 1.2.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:05:26Z",
+      "url": "https://github.com/UnitVectorY-Labs/isplaintextfile/commit/b31393ddf6507e4bdb2647826a9426ce4dae4ac7",
+      "is_merge": false
+    },
+    {
       "sha": "2596605029e9bf09f80368ce014f788d22a93e5b",
       "author": "JaredHatfield",
       "message": "Merge pull request #140 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nbuild(deps): bump the codeql group with 3 updates",

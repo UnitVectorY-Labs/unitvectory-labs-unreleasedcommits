@@ -6,6 +6,70 @@
   "latest_release_time": "2026-12-10T23:17:19Z",
   "unreleased_commits": [
     {
+      "sha": "51e4a035917c69819a8fa1e3ab0a624d881232b9",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #129 from UnitVectorY-Labs/enable-stateless\n\nEnable stateless mode for StreamableHTTPHandler",
+      "timestamp": "2026-12-26T16:37:41Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-tf-provider-docs/commit/51e4a035917c69819a8fa1e3ab0a624d881232b9",
+      "is_merge": true
+    },
+    {
+      "sha": "24b753b86f8e120535e6769560ea14c75a8598f1",
+      "author": "JaredHatfield",
+      "message": "Enable stateless mode for StreamableHTTPHandler",
+      "timestamp": "2026-08-08T23:37:28Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-tf-provider-docs/commit/24b753b86f8e120535e6769560ea14c75a8598f1",
+      "is_merge": false
+    },
+    {
+      "sha": "68d0912498953c09e75d03c117febdd382984fff",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #196 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable.yml-2.8.1\n\nchore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:49:29Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-tf-provider-docs/commit/68d0912498953c09e75d03c117febdd382984fff",
+      "is_merge": true
+    },
+    {
+      "sha": "fbf9e5eb3b9485a0d9d9f9093adac04edc1bd370",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T12:29:56Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-tf-provider-docs/commit/fbf9e5eb3b9485a0d9d9f9093adac04edc1bd370",
+      "is_merge": false
+    },
+    {
+      "sha": "dbec388c2d75742b7dbe4f91dd2f162847e8b601",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #195 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable-pr.yml-2.8.1\n\nchore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:27:01Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-tf-provider-docs/commit/dbec388c2d75742b7dbe4f91dd2f162847e8b601",
+      "is_merge": true
+    },
+    {
+      "sha": "5efdcc464ba23473bac38d1220a7b3ef5f26e42b",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:41:56Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-tf-provider-docs/commit/5efdcc464ba23473bac38d1220a7b3ef5f26e42b",
+      "is_merge": false
+    },
+    {
+      "sha": "d8472407a1264c29e665435b0c72f17bc9b31509",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #194 from UnitVectorY-Labs/dependabot/github_actions/UnitVectorY-Labs/chromadb-repo-indexer-1.2.4\n\nchore(deps): bump UnitVectorY-Labs/chromadb-repo-indexer from 1.2.3 to 1.2.4",
+      "timestamp": "2026-12-26T11:37:55Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-tf-provider-docs/commit/d8472407a1264c29e665435b0c72f17bc9b31509",
+      "is_merge": true
+    },
+    {
+      "sha": "134b2eb2fe95cd3bff81b0f426307970600fdac7",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump UnitVectorY-Labs/chromadb-repo-indexer\n\nBumps [UnitVectorY-Labs/chromadb-repo-indexer](https://github.com/unitvectory-labs/chromadb-repo-indexer) from 1.2.3 to 1.2.4.\n- [Release notes](https://github.com/unitvectory-labs/chromadb-repo-indexer/releases)\n- [Commits](https://github.com/unitvectory-labs/chromadb-repo-indexer/compare/9524dea066d587a9a0e314f0fa1140da85c3e9c0...853f2d566eb32a069e153dd8705dd51e8ba61caa)\n\n---\nupdated-dependencies:\n- dependency-name: UnitVectorY-Labs/chromadb-repo-indexer\n  dependency-version: 1.2.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:22:34Z",
+      "url": "https://github.com/UnitVectorY-Labs/mcp-tf-provider-docs/commit/134b2eb2fe95cd3bff81b0f426307970600fdac7",
+      "is_merge": false
+    },
+    {
       "sha": "dd8371dc42f8f362d3300dfc8457319502411c7b",
       "author": "JaredHatfield",
       "message": "Merge pull request #176 from UnitVectorY-Labs/migrate-json-v2\n\nMigrate tool argument decoding to JSON v2",

@@ -6,6 +6,94 @@
   "latest_release_time": "2026-12-19T15:18:37Z",
   "unreleased_commits": [
     {
+      "sha": "4c9c12f3e24772d3d5c6c4a389cb944772feb114",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #239 from UnitVectorY-Labs/gitrepoforge/java17-template-sync\n\ngitrepoforge: apply desired state for JSONassertify",
+      "timestamp": "2026-12-26T14:21:25Z",
+      "url": "https://github.com/UnitVectorY-Labs/JSONassertify/commit/4c9c12f3e24772d3d5c6c4a389cb944772feb114",
+      "is_merge": true
+    },
+    {
+      "sha": "0faeb840fc67fd538234e8847dbd28039ba917b7",
+      "author": "JaredHatfield",
+      "message": "gitrepoforge: apply desired state for JSONassertify",
+      "timestamp": "2026-12-26T14:20:00Z",
+      "url": "https://github.com/UnitVectorY-Labs/JSONassertify/commit/0faeb840fc67fd538234e8847dbd28039ba917b7",
+      "is_merge": false
+    },
+    {
+      "sha": "5f45020f2500993975671c64ca46eab0a41316fe",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #235 from UnitVectorY-Labs/dependabot/maven/org.apache.maven.plugins-maven-source-plugin-3.5.0\n\nchore(deps-dev): bump org.apache.maven.plugins:maven-source-plugin from 3.4.0 to 3.5.0",
+      "timestamp": "2026-12-26T13:36:57Z",
+      "url": "https://github.com/UnitVectorY-Labs/JSONassertify/commit/5f45020f2500993975671c64ca46eab0a41316fe",
+      "is_merge": true
+    },
+    {
+      "sha": "5a2a3281791fba60d137991d1146efe62baa9bae",
+      "author": "JaredHatfield",
+      "message": "Merge branch 'main' into dependabot/maven/org.apache.maven.plugins-maven-source-plugin-3.5.0",
+      "timestamp": "2026-12-26T13:34:56Z",
+      "url": "https://github.com/UnitVectorY-Labs/JSONassertify/commit/5a2a3281791fba60d137991d1146efe62baa9bae",
+      "is_merge": true
+    },
+    {
+      "sha": "78d5bea0bf051ede10f8d288bd7e85707026ff82",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #236 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable.yml-2.8.1\n\nchore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:46:59Z",
+      "url": "https://github.com/UnitVectorY-Labs/JSONassertify/commit/78d5bea0bf051ede10f8d288bd7e85707026ff82",
+      "is_merge": true
+    },
+    {
+      "sha": "3e6401997c67f0b3645469d1960b30d489685db9",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T12:26:30Z",
+      "url": "https://github.com/UnitVectorY-Labs/JSONassertify/commit/3e6401997c67f0b3645469d1960b30d489685db9",
+      "is_merge": false
+    },
+    {
+      "sha": "80a404e972ab7b43a5e1587b066ede9d39d73489",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #237 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable-pr.yml-2.8.1\n\nchore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:24:27Z",
+      "url": "https://github.com/UnitVectorY-Labs/JSONassertify/commit/80a404e972ab7b43a5e1587b066ede9d39d73489",
+      "is_merge": true
+    },
+    {
+      "sha": "c4fa33f85809341528864a5d786cef24f760b2e6",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:36:55Z",
+      "url": "https://github.com/UnitVectorY-Labs/JSONassertify/commit/c4fa33f85809341528864a5d786cef24f760b2e6",
+      "is_merge": false
+    },
+    {
+      "sha": "2af8e419be1763633af930ca1a27ed6d74d3bb4c",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #238 from UnitVectorY-Labs/dependabot/github_actions/UnitVectorY-Labs/chromadb-repo-indexer-1.2.4\n\nchore(deps): bump UnitVectorY-Labs/chromadb-repo-indexer from 1.2.3 to 1.2.4",
+      "timestamp": "2026-12-26T11:34:53Z",
+      "url": "https://github.com/UnitVectorY-Labs/JSONassertify/commit/2af8e419be1763633af930ca1a27ed6d74d3bb4c",
+      "is_merge": true
+    },
+    {
+      "sha": "2b4f8979401032c490c817e48b22e0f8256be12d",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump UnitVectorY-Labs/chromadb-repo-indexer\n\nBumps [UnitVectorY-Labs/chromadb-repo-indexer](https://github.com/unitvectory-labs/chromadb-repo-indexer) from 1.2.3 to 1.2.4.\n- [Release notes](https://github.com/unitvectory-labs/chromadb-repo-indexer/releases)\n- [Commits](https://github.com/unitvectory-labs/chromadb-repo-indexer/compare/9524dea066d587a9a0e314f0fa1140da85c3e9c0...853f2d566eb32a069e153dd8705dd51e8ba61caa)\n\n---\nupdated-dependencies:\n- dependency-name: UnitVectorY-Labs/chromadb-repo-indexer\n  dependency-version: 1.2.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:06:48Z",
+      "url": "https://github.com/UnitVectorY-Labs/JSONassertify/commit/2b4f8979401032c490c817e48b22e0f8256be12d",
+      "is_merge": false
+    },
+    {
+      "sha": "742ceeb08fd45762f12d60649e001d8ed1c7e80d",
+      "author": "dependabot[bot]",
+      "message": "chore(deps-dev): bump org.apache.maven.plugins:maven-source-plugin\n\nBumps [org.apache.maven.plugins:maven-source-plugin](https://github.com/apache/maven-source-plugin) from 3.4.0 to 3.5.0.\n- [Release notes](https://github.com/apache/maven-source-plugin/releases)\n- [Commits](https://github.com/apache/maven-source-plugin/compare/maven-source-plugin-3.4.0...maven-source-plugin-3.5.0)\n\n---\nupdated-dependencies:\n- dependency-name: org.apache.maven.plugins:maven-source-plugin\n  dependency-version: 3.5.0\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:01:43Z",
+      "url": "https://github.com/UnitVectorY-Labs/JSONassertify/commit/742ceeb08fd45762f12d60649e001d8ed1c7e80d",
+      "is_merge": false
+    },
+    {
       "sha": "eea7e32a12b849c4857062ed7c511ca97ebfdee6",
       "author": "JaredHatfield",
       "message": "Increment version to 0.1.2-SNAPSHOT",

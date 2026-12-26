@@ -6,6 +6,70 @@
   "latest_release_time": "2026-09-03T09:52:55Z",
   "unreleased_commits": [
     {
+      "sha": "a7f121801103a0246acec8a6d2f12adea53794b2",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #36 from UnitVectorY-Labs/copilot/verify-tofu-template-library\n\nAdd $${ and %%{ escape sequence support and improve test coverage",
+      "timestamp": "2026-12-26T16:38:13Z",
+      "url": "https://github.com/UnitVectorY-Labs/tofu-template-tester/commit/a7f121801103a0246acec8a6d2f12adea53794b2",
+      "is_merge": true
+    },
+    {
+      "sha": "1c8c0c1f3b1551ba037c90b3e0544172924a6315",
+      "author": "JaredHatfield",
+      "message": "Add $${ and %%{ escape sequence support and expand tests",
+      "timestamp": "2026-12-26T16:36:59Z",
+      "url": "https://github.com/UnitVectorY-Labs/tofu-template-tester/commit/1c8c0c1f3b1551ba037c90b3e0544172924a6315",
+      "is_merge": false
+    },
+    {
+      "sha": "d3ad5702b7e8c60d6c9f8647ec5927e4b784bee5",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #156 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable.yml-2.8.1\n\nbuild(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:49:21Z",
+      "url": "https://github.com/UnitVectorY-Labs/tofu-template-tester/commit/d3ad5702b7e8c60d6c9f8647ec5927e4b784bee5",
+      "is_merge": true
+    },
+    {
+      "sha": "5aeb8059049632cc1d787e5886a034dfd8dc32ac",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T12:29:41Z",
+      "url": "https://github.com/UnitVectorY-Labs/tofu-template-tester/commit/5aeb8059049632cc1d787e5886a034dfd8dc32ac",
+      "is_merge": false
+    },
+    {
+      "sha": "7908652a9549520712f18ab162c310d93e2dc792",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #158 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable-pr.yml-2.8.1\n\nbuild(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:26:53Z",
+      "url": "https://github.com/UnitVectorY-Labs/tofu-template-tester/commit/7908652a9549520712f18ab162c310d93e2dc792",
+      "is_merge": true
+    },
+    {
+      "sha": "660ac238097cc26ef8f55e7e887517743477186e",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:43:56Z",
+      "url": "https://github.com/UnitVectorY-Labs/tofu-template-tester/commit/660ac238097cc26ef8f55e7e887517743477186e",
+      "is_merge": false
+    },
+    {
+      "sha": "c9233f02d1e44f8affe0ae5af700a1605601a12b",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #157 from UnitVectorY-Labs/dependabot/github_actions/UnitVectorY-Labs/chromadb-repo-indexer-1.2.4\n\nbuild(deps): bump UnitVectorY-Labs/chromadb-repo-indexer from 1.2.3 to 1.2.4",
+      "timestamp": "2026-12-26T11:37:47Z",
+      "url": "https://github.com/UnitVectorY-Labs/tofu-template-tester/commit/c9233f02d1e44f8affe0ae5af700a1605601a12b",
+      "is_merge": true
+    },
+    {
+      "sha": "e2673388e70bde0611456f1654274a8825e297f4",
+      "author": "dependabot[bot]",
+      "message": "build(deps): bump UnitVectorY-Labs/chromadb-repo-indexer\n\nBumps [UnitVectorY-Labs/chromadb-repo-indexer](https://github.com/unitvectory-labs/chromadb-repo-indexer) from 1.2.3 to 1.2.4.\n- [Release notes](https://github.com/unitvectory-labs/chromadb-repo-indexer/releases)\n- [Commits](https://github.com/unitvectory-labs/chromadb-repo-indexer/compare/9524dea066d587a9a0e314f0fa1140da85c3e9c0...853f2d566eb32a069e153dd8705dd51e8ba61caa)\n\n---\nupdated-dependencies:\n- dependency-name: UnitVectorY-Labs/chromadb-repo-indexer\n  dependency-version: 1.2.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:14:02Z",
+      "url": "https://github.com/UnitVectorY-Labs/tofu-template-tester/commit/e2673388e70bde0611456f1654274a8825e297f4",
+      "is_merge": false
+    },
+    {
       "sha": "42971e03fb34cbc7c503588cd5ffdb0c2a39842c",
       "author": "JaredHatfield",
       "message": "Merge pull request #155 from UnitVectorY-Labs/dependabot/github_actions/codeql-dceba9cf0f\n\nbuild(deps): bump the codeql group with 3 updates",

@@ -6,6 +6,126 @@
   "latest_release_time": "2026-06-22T22:22:29Z",
   "unreleased_commits": [
     {
+      "sha": "0a1951c09793b056f58a00d44d455b1d51ba06e9",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #323 from UnitVectorY-Labs/dependabot/maven/com.google.cloud-google-cloud-firestore-3.56.0\n\nchore(deps): bump com.google.cloud:google-cloud-firestore from 3.55.0 to 3.56.0",
+      "timestamp": "2026-12-26T13:48:03Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/0a1951c09793b056f58a00d44d455b1d51ba06e9",
+      "is_merge": true
+    },
+    {
+      "sha": "104a6d8f407e0d6571128713e54f197a523c7e28",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump com.google.cloud:google-cloud-firestore\n\nBumps [com.google.cloud:google-cloud-firestore](https://github.com/googleapis/google-cloud-java) from 3.55.0 to 3.56.0.\n- [Release notes](https://github.com/googleapis/google-cloud-java/releases)\n- [Changelog](https://github.com/googleapis/google-cloud-java/blob/main/java-document-ai/CHANGELOG.md)\n- [Commits](https://github.com/googleapis/google-cloud-java/commits)\n\n---\nupdated-dependencies:\n- dependency-name: com.google.cloud:google-cloud-firestore\n  dependency-version: 3.56.0\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T13:45:49Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/104a6d8f407e0d6571128713e54f197a523c7e28",
+      "is_merge": false
+    },
+    {
+      "sha": "88cd89b87d355ba6825d945365c81ae997895740",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #325 from UnitVectorY-Labs/dependabot/maven/com.unitvectory-jsonparamunit-0.0.10\n\nchore(deps-dev): bump com.unitvectory:jsonparamunit from 0.0.9 to 0.0.10",
+      "timestamp": "2026-12-26T13:44:51Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/88cd89b87d355ba6825d945365c81ae997895740",
+      "is_merge": true
+    },
+    {
+      "sha": "60b38a70c522c9e406486921519f0017126211f5",
+      "author": "dependabot[bot]",
+      "message": "chore(deps-dev): bump com.unitvectory:jsonparamunit from 0.0.9 to 0.0.10\n\nBumps [com.unitvectory:jsonparamunit](https://github.com/UnitVectorY-Labs/jsonparamunit) from 0.0.9 to 0.0.10.\n- [Release notes](https://github.com/UnitVectorY-Labs/jsonparamunit/releases)\n- [Commits](https://github.com/UnitVectorY-Labs/jsonparamunit/compare/v0.0.9...v0.0.10)\n\n---\nupdated-dependencies:\n- dependency-name: com.unitvectory:jsonparamunit\n  dependency-version: 0.0.10\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T13:42:46Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/60b38a70c522c9e406486921519f0017126211f5",
+      "is_merge": false
+    },
+    {
+      "sha": "d26894e2b5d3731f86d96bccb8d6d7b9b473d1f6",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #324 from UnitVectorY-Labs/dependabot/maven/com.unitvectory-fileparamunit-0.1.4\n\nchore(deps-dev): bump com.unitvectory:fileparamunit from 0.1.3 to 0.1.4",
+      "timestamp": "2026-12-26T13:41:45Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/d26894e2b5d3731f86d96bccb8d6d7b9b473d1f6",
+      "is_merge": true
+    },
+    {
+      "sha": "9118556b29f4f8d0b8d82d0674abba8d545927ac",
+      "author": "dependabot[bot]",
+      "message": "chore(deps-dev): bump com.unitvectory:fileparamunit from 0.1.3 to 0.1.4\n\nBumps [com.unitvectory:fileparamunit](https://github.com/UnitVectorY-Labs/fileparamunit) from 0.1.3 to 0.1.4.\n- [Release notes](https://github.com/UnitVectorY-Labs/fileparamunit/releases)\n- [Commits](https://github.com/UnitVectorY-Labs/fileparamunit/compare/v0.1.3...v0.1.4)\n\n---\nupdated-dependencies:\n- dependency-name: com.unitvectory:fileparamunit\n  dependency-version: 0.1.4\n  dependency-type: direct:development\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T13:39:17Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/9118556b29f4f8d0b8d82d0674abba8d545927ac",
+      "is_merge": false
+    },
+    {
+      "sha": "9f7696cb357df6ca0c6cd3a926ba2614a723f5b7",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #326 from UnitVectorY-Labs/dependabot/maven/org.apache.maven.plugins-maven-source-plugin-3.5.0\n\nchore(deps-dev): bump org.apache.maven.plugins:maven-source-plugin from 3.4.0 to 3.5.0",
+      "timestamp": "2026-12-26T13:37:34Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/9f7696cb357df6ca0c6cd3a926ba2614a723f5b7",
+      "is_merge": true
+    },
+    {
+      "sha": "2fa34d7051d0eeda79bfb1f955fdbe42cd4f81bd",
+      "author": "JaredHatfield",
+      "message": "Merge branch 'main' into dependabot/maven/org.apache.maven.plugins-maven-source-plugin-3.5.0",
+      "timestamp": "2026-12-26T13:35:11Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/2fa34d7051d0eeda79bfb1f955fdbe42cd4f81bd",
+      "is_merge": true
+    },
+    {
+      "sha": "18f67368f43af8f8ba4e26fccd419f77792532a2",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #328 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable.yml-2.8.1\n\nchore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:46:50Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/18f67368f43af8f8ba4e26fccd419f77792532a2",
+      "is_merge": true
+    },
+    {
+      "sha": "c1c50c3d824b6eddc33c118621d8114fd173e49d",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T12:26:24Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/c1c50c3d824b6eddc33c118621d8114fd173e49d",
+      "is_merge": false
+    },
+    {
+      "sha": "9be40fab23c3dfdd3a5aee1e25c3e004fc10833e",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #327 from UnitVectorY-Labs/dependabot/github_actions/google/osv-scanner-action/dot-github/workflows/osv-scanner-reusable-pr.yml-2.8.1\n\nchore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml from 2.7.1 to 2.8.1",
+      "timestamp": "2026-12-26T12:24:18Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/9be40fab23c3dfdd3a5aee1e25c3e004fc10833e",
+      "is_merge": true
+    },
+    {
+      "sha": "65550e151003b537f8e0af10a73ca8bf263551a7",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n\nBumps [google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml](https://github.com/google/osv-scanner-action) from 2.7.1 to 2.8.1.\n- [Release notes](https://github.com/google/osv-scanner-action/releases)\n- [Commits](https://github.com/google/osv-scanner-action/compare/32d3cd482bdadfb38b186c0ad1b031902d55d932...b063649de1d90608953d3544d68935524358a428)\n\n---\nupdated-dependencies:\n- dependency-name: google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml\n  dependency-version: 2.8.1\n  dependency-type: direct:production\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:36:37Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/65550e151003b537f8e0af10a73ca8bf263551a7",
+      "is_merge": false
+    },
+    {
+      "sha": "fcd9acd0b30a5b75877454cce80bcf1dcf5dd38c",
+      "author": "JaredHatfield",
+      "message": "Merge pull request #329 from UnitVectorY-Labs/dependabot/github_actions/UnitVectorY-Labs/chromadb-repo-indexer-1.2.4\n\nchore(deps): bump UnitVectorY-Labs/chromadb-repo-indexer from 1.2.3 to 1.2.4",
+      "timestamp": "2026-12-26T11:34:40Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/fcd9acd0b30a5b75877454cce80bcf1dcf5dd38c",
+      "is_merge": true
+    },
+    {
+      "sha": "47cb3acd5467b5a0f2f88b2e3733b1d23fee0b1e",
+      "author": "dependabot[bot]",
+      "message": "chore(deps): bump UnitVectorY-Labs/chromadb-repo-indexer\n\nBumps [UnitVectorY-Labs/chromadb-repo-indexer](https://github.com/unitvectory-labs/chromadb-repo-indexer) from 1.2.3 to 1.2.4.\n- [Release notes](https://github.com/unitvectory-labs/chromadb-repo-indexer/releases)\n- [Commits](https://github.com/unitvectory-labs/chromadb-repo-indexer/compare/9524dea066d587a9a0e314f0fa1140da85c3e9c0...853f2d566eb32a069e153dd8705dd51e8ba61caa)\n\n---\nupdated-dependencies:\n- dependency-name: UnitVectorY-Labs/chromadb-repo-indexer\n  dependency-version: 1.2.4\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:05:52Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/47cb3acd5467b5a0f2f88b2e3733b1d23fee0b1e",
+      "is_merge": false
+    },
+    {
+      "sha": "142e045601437ad50394fd5dca37394e42493d34",
+      "author": "dependabot[bot]",
+      "message": "chore(deps-dev): bump org.apache.maven.plugins:maven-source-plugin\n\nBumps [org.apache.maven.plugins:maven-source-plugin](https://github.com/apache/maven-source-plugin) from 3.4.0 to 3.5.0.\n- [Release notes](https://github.com/apache/maven-source-plugin/releases)\n- [Commits](https://github.com/apache/maven-source-plugin/compare/maven-source-plugin-3.4.0...maven-source-plugin-3.5.0)\n\n---\nupdated-dependencies:\n- dependency-name: org.apache.maven.plugins:maven-source-plugin\n  dependency-version: 3.5.0\n  dependency-type: direct:development\n  update-type: version-update:semver-minor\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+      "timestamp": "2026-12-26T11:01:52Z",
+      "url": "https://github.com/UnitVectorY-Labs/firestoreproto2map/commit/142e045601437ad50394fd5dca37394e42493d34",
+      "is_merge": false
+    },
+    {
       "sha": "deb23c43705371a9a8c122ed3431b45fd6839133",
       "author": "JaredHatfield",
       "message": "Merge pull request #320 from UnitVectorY-Labs/dependabot/maven/org.apache.maven.plugins-maven-surefire-plugin-3.7.0\n\nchore(deps-dev): bump org.apache.maven.plugins:maven-surefire-plugin from 3.6.1 to 3.7.0",
